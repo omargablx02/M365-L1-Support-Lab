@@ -37,7 +37,7 @@ This repo turns those questions into repeatable runbooks with a clear verificati
 | 04 | [Shared mailbox and delegation](runbooks/04-shared-mailbox.md) | Permissions tested; send/receive test pending |
 | 05 | [Distribution list and delivery](runbooks/05-distribution-list.md) | Send test completed 27-Nov-2026 |
 | 06 | [Mail flow and message trace](runbooks/06-mail-flow.md) | Planned |
-| 07 | [Service Health triage](runbooks/07-service-health.md) | Read-only review completed 26-Nov-2026 |
+| 07 | [Service Health triage](runbooks/07-service-health.md) | Tested 2026-12-02 against a real advisory; screenshots pending |
 | 08 | [User offboarding](runbooks/08-offboarding.md) | Planned |
 | 09 | [Security baseline audit](security/baseline-audit.md) | In progress |
 
