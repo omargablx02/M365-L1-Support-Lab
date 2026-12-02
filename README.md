@@ -31,7 +31,7 @@ This repo turns those questions into repeatable runbooks with a clear verificati
 
 | # | Runbook | Status |
 |---|---------|--------|
-| 01 | [User onboarding](runbooks/01-onboarding.md) | Tested 2026-12-02; evidence capture pending |
+| 01 | [User onboarding](runbooks/01-onboarding.md) | Tested 2026-12-02; evidence captured |
 | 02 | [Sign-in and password troubleshooting](runbooks/02-sign-in-and-password.md) | Tested in an earlier lab; evidence capture pending |
 | 03 | [Licenses and group access](runbooks/03-licenses-and-groups.md) | Tested in an earlier lab |
 | 04 | [Shared mailbox and delegation](runbooks/04-shared-mailbox.md) | Permissions tested; send/receive test pending |
@@ -53,6 +53,16 @@ This repo turns those questions into repeatable runbooks with a clear verificati
 - Screenshots are cropped or blurred to remove the tenant domain, email addresses, and any personal data.
 - No credentials, recovery codes, billing pages, or license keys are committed.
 - Each runbook has a verification section; a screenshot of a menu is not proof that the task worked.
+
+## Evidence
+
+| Step | Screenshot |
+|------|------------|
+| User created | [`01-onboarding-create.png`](evidence/01-onboarding-create.png) |
+| Licensing group membership | [`01-onboarding-group.png`](evidence/01-onboarding-group.png) |
+| Distribution list membership | [`01-onboarding-distribution.png`](evidence/01-onboarding-distribution.png) |
+| Business Basic inherited from the group | [`01-onboarding-license.png`](evidence/01-onboarding-license.png) |
+| Outlook on the web opened | [`01-onboarding-signin.png`](evidence/01-onboarding-signin.png) |
 
 ## Status
 

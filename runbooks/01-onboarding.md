@@ -1,6 +1,6 @@
 # 01 — User Onboarding
 
-**Status:** Tested 2026-12-02; evidence capture pending  
+**Status:** Tested 2026-12-02; evidence captured  
 **Last verified:** 2026-12-02  
 **Scope:** Lab tenant only
 
@@ -73,13 +73,15 @@ A new starter needs an account, a license, group access, and a working sign-in.
 
 ## Evidence
 
-- `evidence/make_labuser6.PNG` — user created
-- `evidence/join_group_license_labuser6.PNG` — added to the licensing group
-- `evidence/distribution_list_labuser6.PNG` — added to the distribution list
-- `evidence/Business_Basic_labuser6.PNG` — Business Basic inherited from the group
-- `evidence/Outlook_labuser6.PNG` — Outlook on the web opened
+| Step | File |
+|------|------|
+| User created | [`01-onboarding-create.png`](../evidence/01-onboarding-create.png) |
+| Added to the licensing group | [`01-onboarding-group.png`](../evidence/01-onboarding-group.png) |
+| Added to the distribution list | [`01-onboarding-distribution.png`](../evidence/01-onboarding-distribution.png) |
+| Business Basic inherited from the group | [`01-onboarding-license.png`](../evidence/01-onboarding-license.png) |
+| Outlook on the web opened | [`01-onboarding-signin.png`](../evidence/01-onboarding-signin.png) |
 
-These are the screenshots as captured. Do not edit or re-crop them; replace a file only if it shows a domain or an email address.
+These are the screenshots as captured, only renamed. Do not edit or re-crop them; replace a file only if it shows a domain or an email address.
 
 ## Notes and limits
 
