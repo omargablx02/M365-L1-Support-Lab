@@ -31,7 +31,7 @@ This repo turns those questions into repeatable runbooks with a clear verificati
 
 | # | Runbook | Status |
 |---|---------|--------|
-| 01 | [User onboarding](runbooks/01-onboarding.md) | Tested in an earlier lab; evidence capture pending |
+| 01 | [User onboarding](runbooks/01-onboarding.md) | Tested 2026-12-02; evidence capture pending |
 | 02 | [Sign-in and password troubleshooting](runbooks/02-sign-in-and-password.md) | Tested in an earlier lab; evidence capture pending |
 | 03 | [Licenses and group access](runbooks/03-licenses-and-groups.md) | Tested in an earlier lab |
 | 04 | [Shared mailbox and delegation](runbooks/04-shared-mailbox.md) | Permissions tested; send/receive test pending |

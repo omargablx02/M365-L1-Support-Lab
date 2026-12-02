@@ -1,7 +1,7 @@
 # 01 — User Onboarding
 
-**Status:** Tested in an earlier lab; evidence capture pending  
-**Last verified:** 2026-11-27  
+**Status:** Tested 2026-12-02; evidence capture pending  
+**Last verified:** 2026-12-02  
 **Scope:** Lab tenant only
 
 ## When to use this
