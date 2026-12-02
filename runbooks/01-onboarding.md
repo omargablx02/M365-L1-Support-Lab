@@ -1,6 +1,6 @@
 # 01 — User Onboarding
 
-**Status:** Tested 2026-12-02; evidence capture pending  
+**Status:** Tested 2026-12-02; evidence captured  
 **Last verified:** 2026-12-02  
 **Scope:** Lab tenant only
 
@@ -59,11 +59,11 @@ A new starter needs an account, a license, group access, and a working sign-in.
 
 | Test | Expected result | Actual result |
 |------|-----------------|---------------|
-| Account exists | User appears in Active users |  |
-| Group membership | User is in `Lab-IT-Team` |  |
-| License | Business Basic is assigned |  |
-| Sign-in | User can sign in |  |
-| Mail | User can open Outlook on the web |  |
+| Account exists | User appears in Active users | Passed — `labuser6` created and listed in Active users (02-Dec-2026) |
+| Group membership | User is in `Lab-IT-Team` | Passed — user appears in the licensing group member list |
+| License | Business Basic is assigned | Passed — Microsoft 365 Business Basic inherited through group-based licensing |
+| Sign-in | User can sign in | Passed — user signed in; Microsoft Authenticator registered on first sign-in |
+| Mail | User can open Outlook on the web | Passed — Outlook on the web opened with an empty inbox |
 
 ## Rollback
 
@@ -73,9 +73,15 @@ A new starter needs an account, a license, group access, and a working sign-in.
 
 ## Evidence
 
-- Sanitized screenshot of the user's license page
-- Sanitized screenshot of the group membership
-- Screenshot of a successful sign-in or Outlook on the web
+| Step | File |
+|------|------|
+| User created | [`evidence/01-onboarding-create.png`](../evidence/01-onboarding-create.png) |
+| Added to the licensing group | [`evidence/01-onboarding-group.png`](../evidence/01-onboarding-group.png) |
+| Added to the distribution list | [`evidence/01-onboarding-distribution.png`](../evidence/01-onboarding-distribution.png) |
+| License inherited from the group | [`evidence/01-onboarding-license.png`](../evidence/01-onboarding-license.png) |
+| Outlook on the web opened | [`evidence/01-onboarding-signin.png`](../evidence/01-onboarding-signin.png) |
+
+All five images are cropped and email addresses are blacked out. The tenant domain is not visible in any of them.
 
 ## Notes and limits
 
