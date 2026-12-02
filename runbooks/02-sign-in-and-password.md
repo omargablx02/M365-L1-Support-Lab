@@ -80,3 +80,9 @@ A user cannot sign in, is blocked, forgot the password, or reports an unexpected
 - This runbook does not configure MFA or Conditional Access.
 - Detailed sign-in logs and risk reports may require a higher license; record what is actually available.
 - Do not claim production identity administration from this lab.
+
+## Observed during the lab
+
+- During first sign-in, one lab user registered **Microsoft Authenticator** on a mobile device.
+- This is user-driven MFA registration, not a tenant-wide MFA policy and not Conditional Access.
+- Evidence to keep: a sanitized **Security info** page showing the method name only. Do not capture QR codes, verification codes, phone numbers, or email addresses.

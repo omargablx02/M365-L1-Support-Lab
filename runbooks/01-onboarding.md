@@ -51,8 +51,9 @@ A new starter needs an account, a license, group access, and a working sign-in.
 
 1. Open a private browser window.
 2. Sign in as the new lab user.
-3. Confirm the user can open Outlook on the web.
-4. Confirm the user can see the expected apps.
+3. If prompted, complete MFA registration with Microsoft Authenticator.
+4. Confirm the user can open Outlook on the web.
+5. Confirm the user can see the expected apps.
 
 ## Verification
 

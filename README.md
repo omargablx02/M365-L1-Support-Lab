@@ -25,6 +25,7 @@ This repo turns those questions into repeatable runbooks with a clear verificati
 - Distribution list and delivery test
 - Service Health checks
 - Read-only security baseline review
+- One lab user registered Microsoft Authenticator during first sign-in (user registration, not tenant-wide enforcement)
 
 ## Runbooks
 
