@@ -79,6 +79,7 @@ A new starter needs an account, a license, group access, and a working sign-in.
 
 ## Notes and limits
 
+- The new user is a standard user and cannot open the Microsoft 365 admin center. Admin tasks must be done from the admin account; this is expected behavior, not a fault.
 - The tenant domain must be cropped or blurred in every screenshot.
 - This is a trial tenant, not production administration.
 - Do not claim Intune, Autopilot, or device management from this runbook.
