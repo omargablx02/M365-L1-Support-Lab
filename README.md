@@ -63,8 +63,8 @@ This repo turns those questions into repeatable runbooks with a clear verificati
 | Distribution list membership | [`03-distribution.png`](evidence/03-distribution.png) |
 | Business Basic inherited from the group | [`04-license.png`](evidence/04-license.png) |
 | Outlook on the web opened | [`05-signin.png`](evidence/05-signin.png) |
-| Service Health — all services | [`01-service-health.PNG`](evidence/02_runbook/01-service-health.PNG) |
-| Service Health — advisory MO1557494 | [`02-service-health-advisory.PNG`](evidence/02_runbook/02-service-health-advisory.PNG) |
+| Service Health — all services | [`01-service-health.PNG`](evidence/07-service-health/01-service-health.PNG) |
+| Service Health — advisory MO1557494 | [`02-service-health-advisory.PNG`](evidence/07-service-health/02-service-health-advisory.PNG) |
 
 ## Status
 

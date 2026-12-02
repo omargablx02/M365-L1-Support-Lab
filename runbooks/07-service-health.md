@@ -82,5 +82,5 @@ Next Microsoft update: 8 December 2026, 2:00 AM (GMT+2).
 
 | Item | File |
 |------|------|
-| All services and their current status | [`01-service-health.PNG`](../evidence/02_runbook/01-service-health.PNG) |
-| Advisory details | [`02-service-health-advisory.PNG`](../evidence/02_runbook/02-service-health-advisory.PNG) |
+| All services and their current status | [`01-service-health.PNG`](../evidence/07-service-health/01-service-health.PNG) |
+| Advisory details | [`02-service-health-advisory.PNG`](../evidence/07-service-health/02-service-health-advisory.PNG) |
