@@ -32,7 +32,7 @@ This repo turns those questions into repeatable runbooks with a clear verificati
 | # | Runbook | Status |
 |---|---------|--------|
 | 01 | [User onboarding](runbooks/01-onboarding.md) | Tested 2026-12-02; evidence captured |
-| 02 | [Sign-in and password troubleshooting](runbooks/02-sign-in-and-password.md) | Tested in an earlier lab; evidence capture pending |
+| 02 | [Sign-in and password troubleshooting](runbooks/02-sign-in-and-password.md) | Tested 2026-12-02; block/unblock + sign-in evidence; password reset not tested |
 | 03 | [Licenses and group access](runbooks/03-licenses-and-groups.md) | Tested in an earlier lab |
 | 04 | [Shared mailbox and delegation](runbooks/04-shared-mailbox.md) | Permissions tested; send/receive test pending |
 | 05 | [Distribution list and delivery](runbooks/05-distribution-list.md) | Send test completed 27-Nov-2026 |
@@ -65,6 +65,11 @@ This repo turns those questions into repeatable runbooks with a clear verificati
 | Outlook on the web opened | [`05-signin.png`](evidence/05-signin.png) |
 | Service Health — all services | [`01-service-health.PNG`](evidence/07-service-health/01-service-health.PNG) |
 | Service Health — advisory MO1557494 | [`02-service-health-advisory.PNG`](evidence/07-service-health/02-service-health-advisory.PNG) |
+| Account state before blocking | [`01-account-state.PNG`](evidence/02-sign-in/01-account-state.PNG) |
+| Sign-in blocked (admin) | [`02_block_signin.PNG`](evidence/02-sign-in/02_block_signin.PNG) |
+| Sign-in denied (user) | [`03-blocked-signin.PNG`](evidence/02-sign-in/03-blocked-signin.PNG) |
+| Unblocked (admin) | [`04-unblocked-account.PNG`](evidence/02-sign-in/04-unblocked-account.PNG) |
+| Sign-in restored and mail received | [`05-signin-restored.PNG`](evidence/02-sign-in/05-signin-restored.PNG) |
 
 ## Status
 

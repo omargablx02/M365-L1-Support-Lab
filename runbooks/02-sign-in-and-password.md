@@ -1,7 +1,7 @@
 # 02 — Sign-in and Password Troubleshooting
 
-**Status:** Tested in an earlier lab; evidence capture pending  
-**Last verified:** 2026-11-27  
+**Status:** Tested 2026-12-02; evidence captured  
+**Last verified:** 2026-12-02  
 **Scope:** Lab tenant only
 
 ## When to use this
@@ -57,11 +57,11 @@ A user cannot sign in, is blocked, forgot the password, or reports an unexpected
 
 | Test | Expected result | Actual result |
 |------|-----------------|---------------|
-| Service Health | No unexplained platform incident |  |
-| Blocked user | Sign-in is denied |  |
-| Unblocked user | Sign-in works again |  |
-| Password reset | User can sign in with the new password |  |
-| License | User still has the required license |  |
+| Service Health | No unexplained platform incident | Passed — no active incident; advisories only (see runbook 07) |
+| Blocked user | Sign-in is denied | Passed — sign-in showed "Your account has been locked. Contact your support person to unlock it, then try again." |
+| Unblocked user | Sign-in works again | Passed — account unblocked, then signed in and received mail |
+| Password reset | User can sign in with the new password | Not tested in this pass |
+| License | User still has the required license | Passed — Microsoft 365 Business Basic inherited through the licensing group |
 
 ## Rollback
 
@@ -71,9 +71,13 @@ A user cannot sign in, is blocked, forgot the password, or reports an unexpected
 
 ## Evidence
 
-- Sanitized Service Health screenshot
-- Sanitized block/unblock result
-- Sanitized successful sign-in result
+| Step | File |
+|------|------|
+| Account not blocked, license present | [`01-account-state.PNG`](../evidence/02-sign-in/01-account-state.PNG) |
+| Admin view: sign-in blocked | [`02_block_signin.PNG`](../evidence/02-sign-in/02_block_signin.PNG) |
+| User sign-in denied | [`03-blocked-signin.PNG`](../evidence/02-sign-in/03-blocked-signin.PNG) |
+| Admin view after unblock | [`04-unblocked-account.PNG`](../evidence/02-sign-in/04-unblocked-account.PNG) |
+| Sign-in restored and mail received | [`05-signin-restored.PNG`](../evidence/02-sign-in/05-signin-restored.PNG) |
 
 ## Notes and limits
 
@@ -83,6 +87,10 @@ A user cannot sign in, is blocked, forgot the password, or reports an unexpected
 
 ## Observed during the lab
 
+- After **Block sign-in**, the account page shows a **Sign-in blocked** label and the button changes to **Unblock sign-in**.
+- The blocked user sees: *"Your account has been locked. Contact your support person to unlock it, then try again."*
+- The unblock confirmation says changes may take up to 15 minutes to apply; in this lab the user could sign in again shortly after.
+- Blocking does not stop mail delivery to the mailbox and does not delete data.
 - During first sign-in, one lab user registered **Microsoft Authenticator** on a mobile device.
 - This is user-driven MFA registration, not a tenant-wide MFA policy and not Conditional Access.
 - Evidence to keep: a sanitized **Security info** page showing the method name only. Do not capture QR codes, verification codes, phone numbers, or email addresses.
