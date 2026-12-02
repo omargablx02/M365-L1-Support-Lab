@@ -58,11 +58,11 @@ This repo turns those questions into repeatable runbooks with a clear verificati
 
 | Step | Screenshot |
 |------|------------|
-| User created | [`01-onboarding-create.png`](evidence/01-onboarding-create.png) |
-| Licensing group membership | [`01-onboarding-group.png`](evidence/01-onboarding-group.png) |
-| Distribution list membership | [`01-onboarding-distribution.png`](evidence/01-onboarding-distribution.png) |
-| Business Basic inherited from the group | [`01-onboarding-license.png`](evidence/01-onboarding-license.png) |
-| Outlook on the web opened | [`01-onboarding-signin.png`](evidence/01-onboarding-signin.png) |
+| User created | [`01-create.png`](evidence/01-create.png) |
+| Licensing group membership | [`02-group.png`](evidence/02-group.png) |
+| Distribution list membership | [`03-distribution.png`](evidence/03-distribution.png) |
+| Business Basic inherited from the group | [`04-license.png`](evidence/04-license.png) |
+| Outlook on the web opened | [`05-signin.png`](evidence/05-signin.png) |
 
 ## Status
 

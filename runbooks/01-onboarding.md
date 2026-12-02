@@ -75,11 +75,11 @@ A new starter needs an account, a license, group access, and a working sign-in.
 
 | Step | File |
 |------|------|
-| User created | [`01-onboarding-create.png`](../evidence/01-onboarding-create.png) |
-| Added to the licensing group | [`01-onboarding-group.png`](../evidence/01-onboarding-group.png) |
-| Added to the distribution list | [`01-onboarding-distribution.png`](../evidence/01-onboarding-distribution.png) |
-| Business Basic inherited from the group | [`01-onboarding-license.png`](../evidence/01-onboarding-license.png) |
-| Outlook on the web opened | [`01-onboarding-signin.png`](../evidence/01-onboarding-signin.png) |
+| User created | [`01-create.png`](../evidence/01-create.png) |
+| Added to the licensing group | [`02-group.png`](../evidence/02-group.png) |
+| Added to the distribution list | [`03-distribution.png`](../evidence/03-distribution.png) |
+| Business Basic inherited from the group | [`04-license.png`](../evidence/04-license.png) |
+| Outlook on the web opened | [`05-signin.png`](../evidence/05-signin.png) |
 
 These are the screenshots as captured, only renamed. Do not edit or re-crop them; replace a file only if it shows a domain or an email address.
 
