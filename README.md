@@ -37,7 +37,7 @@ This repo turns those questions into repeatable runbooks with a clear verificati
 | 04 | [Shared mailbox and delegation](runbooks/04-shared-mailbox.md) | Permissions tested; send/receive test pending |
 | 05 | [Distribution list and delivery](runbooks/05-distribution-list.md) | Send test completed 27-Nov-2026 |
 | 06 | [Mail flow and message trace](runbooks/06-mail-flow.md) | Planned |
-| 07 | [Service Health triage](runbooks/07-service-health.md) | Tested 2026-12-02 against a real advisory; screenshots pending |
+| 07 | [Service Health triage](runbooks/07-service-health.md) | Tested 2026-12-02 against a real advisory; evidence captured |
 | 08 | [User offboarding](runbooks/08-offboarding.md) | Planned |
 | 09 | [Security baseline audit](security/baseline-audit.md) | In progress |
 
@@ -63,6 +63,8 @@ This repo turns those questions into repeatable runbooks with a clear verificati
 | Distribution list membership | [`03-distribution.png`](evidence/03-distribution.png) |
 | Business Basic inherited from the group | [`04-license.png`](evidence/04-license.png) |
 | Outlook on the web opened | [`05-signin.png`](evidence/05-signin.png) |
+| Service Health — all services | [`01-service-health.PNG`](evidence/02_runbook/01-service-health.PNG) |
+| Service Health — advisory MO1557494 | [`02-service-health-advisory.PNG`](evidence/02_runbook/02-service-health-advisory.PNG) |
 
 ## Status
 

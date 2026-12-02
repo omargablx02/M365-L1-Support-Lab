@@ -1,6 +1,6 @@
 # 07 — Service Health Triage
 
-**Status:** Tested 2026-12-02; screenshots not saved yet  
+**Status:** Tested 2026-12-02; evidence captured  
 **Last verified:** 2026-12-02  
 **Scope:** Lab tenant only
 
@@ -80,7 +80,7 @@ Next Microsoft update: 8 December 2026, 2:00 AM (GMT+2).
 
 ## Evidence
 
-Not captured yet. Planned files, once saved:
-
-- `evidence/01-service-health.png` — the All services list with current status
-- `evidence/02-service-health-advisory.png` — the advisory details
+| Item | File |
+|------|------|
+| All services and their current status | [`01-service-health.PNG`](../evidence/02_runbook/01-service-health.PNG) |
+| Advisory details | [`02-service-health-advisory.PNG`](../evidence/02_runbook/02-service-health-advisory.PNG) |
