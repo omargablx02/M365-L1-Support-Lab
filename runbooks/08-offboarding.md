@@ -34,7 +34,7 @@ A lab user is leaving, and access must be removed without deleting evidence or l
 
 ### 3. Remove access
 
-1. Remove the user from `Lab-IT-Team`.
+1. Remove the user from `Lic-M365-BusinessStandard`.
 2. Remove the user from the distribution list.
 3. Remove the license.
 4. Confirm the license seat is available again.

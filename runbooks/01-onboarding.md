@@ -13,7 +13,7 @@ A new starter needs an account, a license, group access, and a working sign-in.
 - Display name
 - Username
 - Usage location
-- Security group: `Lab-IT-Team`
+- Security group: `Lic-M365-BusinessStandard`
 - Distribution list for the team
 - License: Microsoft 365 Business Basic
 
@@ -30,7 +30,7 @@ A new starter needs an account, a license, group access, and a working sign-in.
 ### 2. Add the user to the licensing group
 
 1. Go to **Teams & groups** → **Active teams & groups** → **Security groups**.
-2. Open `Lab-IT-Team`.
+2. Open `Lic-M365-BusinessStandard`.
 3. Add the new user as a member.
 4. Confirm the user appears in the member list.
 
@@ -60,7 +60,7 @@ A new starter needs an account, a license, group access, and a working sign-in.
 | Test | Expected result | Actual result |
 |------|-----------------|---------------|
 | Account exists | User appears in Active users | Passed — `labuser6` created and listed in Active users (02-Dec-2026) |
-| Group membership | User is in `Lab-IT-Team` | Passed — user appears in the licensing group member list |
+| Group membership | User is in `Lic-M365-BusinessStandard` | Passed — user appears in the licensing group member list |
 | License | Business Basic is assigned | Passed — Microsoft 365 Business Basic inherited through group-based licensing |
 | Sign-in | User can sign in | Passed — user signed in; Microsoft Authenticator registered on first sign-in |
 | Mail | User can open Outlook on the web | Passed — Outlook on the web opened with an empty inbox |

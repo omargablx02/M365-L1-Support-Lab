@@ -10,7 +10,7 @@ A user cannot open a Microsoft 365 app, a license is missing, or access should b
 
 ## What was tested
 
-- Created a security group named `Lab-IT-Team`.
+- Created a security group named `Lic-M365-BusinessStandard`.
 - Added five lab users to the group.
 - Assigned Microsoft 365 Business Basic to the group.
 - Confirmed that removing a user from the group returns the license to the available pool.
@@ -27,14 +27,14 @@ A user cannot open a Microsoft 365 app, a license is missing, or access should b
 ### 2. Assign through the group
 
 1. Go to **Teams & groups** → **Active teams & groups** → **Security groups**.
-2. Open `Lab-IT-Team`.
+2. Open `Lic-M365-BusinessStandard`.
 3. Add the user as a member.
 4. Wait for the license assignment to complete.
 5. Refresh the user's **Licenses and apps** page.
 
 ### 3. Remove access
 
-1. Remove the user from `Lab-IT-Team`.
+1. Remove the user from `Lic-M365-BusinessStandard`.
 2. Confirm the license is no longer assigned.
 3. Confirm the license count is available again.
 
@@ -48,7 +48,7 @@ A user cannot open a Microsoft 365 app, a license is missing, or access should b
 
 | Test | Expected result | Actual result |
 |------|-----------------|---------------|
-| Group membership | User appears in `Lab-IT-Team` |  |
+| Group membership | User appears in `Lic-M365-BusinessStandard` |  |
 | License assignment | Business Basic is assigned through the group |  |
 | App access | Licensed app opens |  |
 | License removal | App access is removed |  |
@@ -56,7 +56,7 @@ A user cannot open a Microsoft 365 app, a license is missing, or access should b
 
 ## Rollback
 
-- Add the user back to `Lab-IT-Team`.
+- Add the user back to `Lic-M365-BusinessStandard`.
 - Wait for the license to reassign.
 - If the license does not return, check for another direct assignment on the user.
 
