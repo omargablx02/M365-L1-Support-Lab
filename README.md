@@ -66,4 +66,4 @@ This repo turns those questions into repeatable runbooks with a clear verificati
 
 ## Status
 
-Work in progress. This repo will be linked from the portfolio only after the first three runbooks have tested evidence.
+Public as of 02-Dec-2026. Runbook 01 has tested evidence: five screenshots covering account creation, licensing group, distribution list, inherited license, and a working Outlook session. Runbooks 02–08 still need their evidence.

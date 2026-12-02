@@ -5,11 +5,16 @@ Store only sanitized evidence here.
 ## Naming
 
 ```text
-01-onboarding-license.png
-01-onboarding-signin.png
-02-blocked-signin.png
-04-shared-mailbox-send.png
+<step number>-<short name>.png
+
+01-create.png
+02-group.png
+03-distribution.png
+04-license.png
+05-signin.png
 ```
+
+Numbers follow the order of the runbook steps.
 
 ## Before uploading
 
