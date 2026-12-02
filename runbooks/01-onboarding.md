@@ -1,6 +1,6 @@
 # 01 — User Onboarding
 
-**Status:** Tested 2026-12-02; evidence captured  
+**Status:** Tested 2026-12-02; evidence capture pending  
 **Last verified:** 2026-12-02  
 **Scope:** Lab tenant only
 
@@ -73,15 +73,13 @@ A new starter needs an account, a license, group access, and a working sign-in.
 
 ## Evidence
 
-| Step | File |
-|------|------|
-| User created | [`evidence/01-onboarding-create.png`](../evidence/01-onboarding-create.png) |
-| Added to the licensing group | [`evidence/01-onboarding-group.png`](../evidence/01-onboarding-group.png) |
-| Added to the distribution list | [`evidence/01-onboarding-distribution.png`](../evidence/01-onboarding-distribution.png) |
-| License inherited from the group | [`evidence/01-onboarding-license.png`](../evidence/01-onboarding-license.png) |
-| Outlook on the web opened | [`evidence/01-onboarding-signin.png`](../evidence/01-onboarding-signin.png) |
+- `evidence/make_labuser6.PNG` — user created
+- `evidence/join_group_license_labuser6.PNG` — added to the licensing group
+- `evidence/distribution_list_labuser6.PNG` — added to the distribution list
+- `evidence/Business_Basic_labuser6.PNG` — Business Basic inherited from the group
+- `evidence/Outlook_labuser6.PNG` — Outlook on the web opened
 
-All five images are cropped and email addresses are blacked out. The tenant domain is not visible in any of them.
+These are the screenshots as captured. Do not edit or re-crop them; replace a file only if it shows a domain or an email address.
 
 ## Notes and limits
 
