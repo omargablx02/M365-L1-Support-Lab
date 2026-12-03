@@ -33,7 +33,7 @@ This repo turns those questions into repeatable runbooks with a clear verificati
 |---|---------|--------|
 | 01 | [User onboarding](runbooks/01-onboarding.md) | Tested 2026-12-02; evidence captured |
 | 02 | [Sign-in and password troubleshooting](runbooks/02-sign-in-and-password.md) | Tested 2026-12-02; block/unblock + sign-in evidence; password reset not tested |
-| 03 | [Licenses and group access](runbooks/03-licenses-and-groups.md) | Tested in an earlier lab |
+| 03 | [Licenses and group access](runbooks/03-licenses-and-groups.md) | Tested 2026-12-03; group license add/remove evidence captured |
 | 04 | [Shared mailbox and delegation](runbooks/04-shared-mailbox.md) | Tested 2026-12-03; receive and Send as evidence captured |
 | 05 | [Distribution list and delivery](runbooks/05-distribution-list.md) | Send test completed 27-Nov-2026 |
 | 06 | [Mail flow and message trace](runbooks/06-mail-flow.md) | Planned |
@@ -72,9 +72,16 @@ This repo turns those questions into repeatable runbooks with a clear verificati
 | Sign-in restored and mail received | [`05-signin-restored.PNG`](evidence/02-sign-in/05-signin-restored.PNG) |
 | Shared mailbox — Read and manage | [`01-full-access.PNG`](evidence/04-shared-mailbox/01-full-access.PNG) |
 | Shared mailbox — Send as | [`02-send-as.PNG`](evidence/04-shared-mailbox/02-send-as.PNG) |
+| Shared mailbox — test message sent | [`03-send-test.PNG`](evidence/04-shared-mailbox/03-send-test.PNG) |
 | Shared mailbox — test message received | [`04-receive.PNG`](evidence/04-shared-mailbox/04-receive.PNG) |
 | Shared mailbox — sender is the mailbox | [`05-send-as-result.PNG`](evidence/04-shared-mailbox/05-send-as-result.PNG) |
+| Licensing group — members | [`01-group-members.PNG`](evidence/03-licenses/01-group-members.PNG) |
+| Licensing group — license inherited | [`02-license-inherited.PNG`](evidence/03-licenses/02-license-inherited.PNG) |
+| License count before removal | [`03-license-count-before.PNG`](evidence/03-licenses/03-license-count-before.PNG) |
+| License removed from the user | [`04-user-license-removed.PNG`](evidence/03-licenses/04-user-license-removed.PNG) |
+| License count after removal | [`05-license-count-after.PNG`](evidence/03-licenses/05-license-count-after.PNG) |
+| License restored after re-adding | [`06-license-restored.PNG`](evidence/03-licenses/06-license-restored.PNG) |
 
 ## Status
 
-Public as of 02-Dec-2026. Runbook 01 has tested evidence: five screenshots covering account creation, licensing group, distribution list, inherited license, and a working Outlook session. Runbooks 02–08 still need their evidence.
+Public as of 02-Dec-2026. Runbooks 01, 02, 03, 04, and 07 have tested evidence with screenshots. Runbooks 05, 06, and 08 still need their evidence.
