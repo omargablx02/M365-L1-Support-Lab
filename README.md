@@ -35,7 +35,7 @@ This repo turns those questions into repeatable runbooks with a clear verificati
 | 02 | [Sign-in and password troubleshooting](runbooks/02-sign-in-and-password.md) | Tested 2026-12-02; block/unblock + sign-in evidence; password reset not tested |
 | 03 | [Licenses and group access](runbooks/03-licenses-and-groups.md) | Tested 2026-12-03; group license add/remove evidence captured |
 | 04 | [Shared mailbox and delegation](runbooks/04-shared-mailbox.md) | Tested 2026-12-03; receive and Send as evidence captured |
-| 05 | [Distribution list and delivery](runbooks/05-distribution-list.md) | Send test completed 27-Nov-2026 |
+| 05 | [Distribution list and delivery](runbooks/05-distribution-list.md) | Tested 2026-12-04; delivery to both members evidenced |
 | 06 | [Mail flow and message trace](runbooks/06-mail-flow.md) | Planned |
 | 07 | [Service Health triage](runbooks/07-service-health.md) | Tested 2026-12-02 against a real advisory; evidence captured |
 | 08 | [User offboarding](runbooks/08-offboarding.md) | Planned |
@@ -81,7 +81,10 @@ This repo turns those questions into repeatable runbooks with a clear verificati
 | License removed from the user | [`04-user-license-removed.PNG`](evidence/03-licenses/04-user-license-removed.PNG) |
 | License count after removal | [`05-license-count-after.PNG`](evidence/03-licenses/05-license-count-after.PNG) |
 | License restored after re-adding | [`06-license-restored.PNG`](evidence/03-licenses/06-license-restored.PNG) |
+| Distribution list — members | [`01-members.PNG`](evidence/05-distribution-list/01-members.PNG) |
+| Distribution list — delivery in labuser2 inbox | [`02-delivery-labuser2.PNG`](evidence/05-distribution-list/02-delivery-labuser2.PNG) |
+| Distribution list — delivery in labuser1 inbox | [`03-delivery-labuser1.PNG`](evidence/05-distribution-list/03-delivery-labuser1.PNG) |
 
 ## Status
 
-Public as of 02-Dec-2026. Runbooks 01, 02, 03, 04, and 07 have tested evidence with screenshots. Runbooks 05, 06, and 08 still need their evidence.
+Public as of 02-Dec-2026. Runbooks 01, 02, 03, 04, 05, and 07 have tested evidence with screenshots. Runbooks 06 and 08 still need their evidence.
