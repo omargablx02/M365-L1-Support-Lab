@@ -1,20 +1,27 @@
 # Evidence
 
-Store only sanitized evidence here.
+One folder per runbook. Each folder has a short README that says what every screenshot shows and what it proves.
+
+| Runbook | Folder | Screenshots |
+|---------|--------|-------------|
+| 01 Onboarding | [01-onboarding](01-onboarding/README.md) | 5 |
+| 02 Sign-in and password | [02-sign-in](02-sign-in/README.md) | 5 |
+| 03 Licenses and group access | [03-licenses](03-licenses/README.md) | 6 |
+| 04 Shared mailbox | [04-shared-mailbox](04-shared-mailbox/README.md) | 5 |
+| 05 Distribution list | [05-distribution-list](05-distribution-list/README.md) | 3 |
+| 06 Mail flow | [06-mail-flow](06-mail-flow/README.md) | Planned |
+| 07 Service Health | [07-service-health](07-service-health/README.md) | 2 |
 
 ## Naming
 
 ```text
-<step number>-<short name>.png
+NN-<short-name>.png
 
-01-create.png
-02-group.png
-03-distribution.png
-04-license.png
-05-signin.png
+01-members.PNG
+02-delivery-labuser2.PNG
 ```
 
-Numbers follow the order of the runbook steps.
+Numbers run in capture order inside the folder. The folder name already identifies the runbook, so the numbers do not need to match the runbook step numbers.
 
 ## Before uploading
 
@@ -23,6 +30,7 @@ Numbers follow the order of the runbook steps.
 - Remove browser tabs, bookmarks, and profile names.
 - Remove billing, payment, and license key pages.
 - Check the image at full size, not just the thumbnail.
+- Do not crop or edit a screenshot after it is committed; replace it only if it exposes a domain or an address.
 
 ## What not to upload
 

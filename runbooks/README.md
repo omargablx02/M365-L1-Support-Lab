@@ -1,0 +1,30 @@
+# Runbooks
+
+Status and evidence links live in the [main README](../README.md#runbooks), so there is one place to update.
+
+| File | Purpose |
+|------|---------|
+| [00-runbook-template.md](00-runbook-template.md) | Template for a new runbook |
+| [01-onboarding.md](01-onboarding.md) | Create a user, license, and first sign-in |
+| [02-sign-in-and-password.md](02-sign-in-and-password.md) | Block, unblock, and password triage |
+| [03-licenses-and-groups.md](03-licenses-and-groups.md) | Group-based licensing |
+| [04-shared-mailbox.md](04-shared-mailbox.md) | Shared mailbox and delegation |
+| [05-distribution-list.md](05-distribution-list.md) | Distribution list and delivery test |
+| [06-mail-flow.md](06-mail-flow.md) | Message trace and forwarding |
+| [07-service-health.md](07-service-health.md) | Service Health triage |
+| [08-offboarding.md](08-offboarding.md) | Offboarding checklist |
+
+## Structure
+
+Every runbook follows the same sections:
+
+1. Status and last verified date
+2. When to use this
+3. What was tested
+4. Steps
+5. Verification table with the actual result
+6. Rollback
+7. Evidence table
+8. Notes and limits
+
+A runbook is not marked tested until the verification table has a real result for each row and the screenshots are linked from its evidence folder.

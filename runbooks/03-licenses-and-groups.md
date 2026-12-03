@@ -52,7 +52,7 @@ A user cannot open a Microsoft 365 app, a license is missing, or access should b
 |------|-----------------|---------------|
 | Group membership | User appears in `Lic-M365-BusinessStandard` | Passed — the group had 9 members; `lic3` was removed and added back during the test |
 | License assignment | Business Basic is assigned through the group | Passed — `labuser1` showed the license as inherited by group-based licensing |
-| App access | Licensed app opens | Passed — a licensed lab user opened Outlook on the web (see [01-onboarding](../evidence/05-signin.png)) |
+| App access | Licensed app opens | Passed — a licensed lab user opened Outlook on the web (see [01-onboarding](../evidence/01-onboarding/05-outlook-signin.png)) |
 | License removal | User loses the license when removed from the group | Passed — `lic3` showed **Licenses (0)** |
 | License count | Seat returns to the pool | Passed — 12 of 25 assigned before removal, 11 of 25 after |
 | Restore | Re-adding the user restores the license | Passed — `lic3` showed Business Basic again after re-adding |

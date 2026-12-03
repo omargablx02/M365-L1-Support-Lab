@@ -41,6 +41,8 @@ This repo turns those questions into repeatable runbooks with a clear verificati
 | 08 | [User offboarding](runbooks/08-offboarding.md) | Planned |
 | 09 | [Security baseline audit](security/baseline-audit.md) | In progress |
 
+Each runbook has a matching evidence folder — see [evidence/README.md](evidence/README.md).
+
 ## What this is not
 
 - Not production Microsoft 365 administration
@@ -56,34 +58,17 @@ This repo turns those questions into repeatable runbooks with a clear verificati
 
 ## Evidence
 
-| Step | Screenshot |
-|------|------------|
-| User created | [`01-create.png`](evidence/01-create.png) |
-| Licensing group membership | [`02-group.png`](evidence/02-group.png) |
-| Distribution list membership | [`03-distribution.png`](evidence/03-distribution.png) |
-| Business Basic inherited from the group | [`04-license.png`](evidence/04-license.png) |
-| Outlook on the web opened | [`05-signin.png`](evidence/05-signin.png) |
-| Service Health — all services | [`01-service-health.PNG`](evidence/07-service-health/01-service-health.PNG) |
-| Service Health — advisory MO1557494 | [`02-service-health-advisory.PNG`](evidence/07-service-health/02-service-health-advisory.PNG) |
-| Account state before blocking | [`01-account-state.PNG`](evidence/02-sign-in/01-account-state.PNG) |
-| Sign-in blocked (admin) | [`02_block_signin.PNG`](evidence/02-sign-in/02_block_signin.PNG) |
-| Sign-in denied (user) | [`03-blocked-signin.PNG`](evidence/02-sign-in/03-blocked-signin.PNG) |
-| Unblocked (admin) | [`04-unblocked-account.PNG`](evidence/02-sign-in/04-unblocked-account.PNG) |
-| Sign-in restored and mail received | [`05-signin-restored.PNG`](evidence/02-sign-in/05-signin-restored.PNG) |
-| Shared mailbox — Read and manage | [`01-full-access.PNG`](evidence/04-shared-mailbox/01-full-access.PNG) |
-| Shared mailbox — Send as | [`02-send-as.PNG`](evidence/04-shared-mailbox/02-send-as.PNG) |
-| Shared mailbox — test message sent | [`03-send-test.PNG`](evidence/04-shared-mailbox/03-send-test.PNG) |
-| Shared mailbox — test message received | [`04-receive.PNG`](evidence/04-shared-mailbox/04-receive.PNG) |
-| Shared mailbox — sender is the mailbox | [`05-send-as-result.PNG`](evidence/04-shared-mailbox/05-send-as-result.PNG) |
-| Licensing group — members | [`01-group-members.PNG`](evidence/03-licenses/01-group-members.PNG) |
-| Licensing group — license inherited | [`02-license-inherited.PNG`](evidence/03-licenses/02-license-inherited.PNG) |
-| License count before removal | [`03-license-count-before.PNG`](evidence/03-licenses/03-license-count-before.PNG) |
-| License removed from the user | [`04-user-license-removed.PNG`](evidence/03-licenses/04-user-license-removed.PNG) |
-| License count after removal | [`05-license-count-after.PNG`](evidence/03-licenses/05-license-count-after.PNG) |
-| License restored after re-adding | [`06-license-restored.PNG`](evidence/03-licenses/06-license-restored.PNG) |
-| Distribution list — members | [`01-members.PNG`](evidence/05-distribution-list/01-members.PNG) |
-| Distribution list — delivery in labuser2 inbox | [`02-delivery-labuser2.PNG`](evidence/05-distribution-list/02-delivery-labuser2.PNG) |
-| Distribution list — delivery in labuser1 inbox | [`03-delivery-labuser1.PNG`](evidence/05-distribution-list/03-delivery-labuser1.PNG) |
+| Runbook | Evidence folder | Screenshots |
+|---------|-----------------|-------------|
+| 01 Onboarding | [01-onboarding](evidence/01-onboarding/README.md) | 5 |
+| 02 Sign-in and password | [02-sign-in](evidence/02-sign-in/README.md) | 5 |
+| 03 Licenses and group access | [03-licenses](evidence/03-licenses/README.md) | 6 |
+| 04 Shared mailbox | [04-shared-mailbox](evidence/04-shared-mailbox/README.md) | 5 |
+| 05 Distribution list | [05-distribution-list](evidence/05-distribution-list/README.md) | 3 |
+| 06 Mail flow | [06-mail-flow](evidence/06-mail-flow/README.md) | Planned |
+| 07 Service Health | [07-service-health](evidence/07-service-health/README.md) | 2 |
+
+Each folder has a short README that says what every screenshot proves.
 
 ## Status
 
