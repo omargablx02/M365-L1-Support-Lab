@@ -34,7 +34,7 @@ This repo turns those questions into repeatable runbooks with a clear verificati
 | 01 | [User onboarding](runbooks/01-onboarding.md) | Tested 2026-12-02; evidence captured |
 | 02 | [Sign-in and password troubleshooting](runbooks/02-sign-in-and-password.md) | Tested 2026-12-02; block/unblock + sign-in evidence; password reset not tested |
 | 03 | [Licenses and group access](runbooks/03-licenses-and-groups.md) | Tested in an earlier lab |
-| 04 | [Shared mailbox and delegation](runbooks/04-shared-mailbox.md) | Permissions tested; send/receive test pending |
+| 04 | [Shared mailbox and delegation](runbooks/04-shared-mailbox.md) | Tested 2026-12-03; receive and Send as evidence captured |
 | 05 | [Distribution list and delivery](runbooks/05-distribution-list.md) | Send test completed 27-Nov-2026 |
 | 06 | [Mail flow and message trace](runbooks/06-mail-flow.md) | Planned |
 | 07 | [Service Health triage](runbooks/07-service-health.md) | Tested 2026-12-02 against a real advisory; evidence captured |
@@ -70,6 +70,10 @@ This repo turns those questions into repeatable runbooks with a clear verificati
 | Sign-in denied (user) | [`03-blocked-signin.PNG`](evidence/02-sign-in/03-blocked-signin.PNG) |
 | Unblocked (admin) | [`04-unblocked-account.PNG`](evidence/02-sign-in/04-unblocked-account.PNG) |
 | Sign-in restored and mail received | [`05-signin-restored.PNG`](evidence/02-sign-in/05-signin-restored.PNG) |
+| Shared mailbox — Read and manage | [`01-full-access.PNG`](evidence/04-shared-mailbox/01-full-access.PNG) |
+| Shared mailbox — Send as | [`02-send-as.PNG`](evidence/04-shared-mailbox/02-send-as.PNG) |
+| Shared mailbox — test message received | [`04-receive.PNG`](evidence/04-shared-mailbox/04-receive.PNG) |
+| Shared mailbox — sender is the mailbox | [`05-send-as-result.PNG`](evidence/04-shared-mailbox/05-send-as-result.PNG) |
 
 ## Status
 
