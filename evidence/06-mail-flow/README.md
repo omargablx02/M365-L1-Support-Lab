@@ -1,14 +1,14 @@
 # Evidence — 06 Mail Flow and Message Trace
 
-**Status:** Planned — no screenshots yet  
+**Tested:** 2026-12-05  
 **Runbook:** [06 — Mail flow and message trace](../../runbooks/06-mail-flow.md)
 
-Planned screenshots:
+| File | What it shows | What it proves |
+|------|---------------|----------------|
+| [`01-message-trace.PNG`](01-message-trace.PNG) | Message trace result for `labuser1` → `lab-dl` | The trace found the message; status **Expanded** |
+| [`02-forwarding.PNG`](02-forwarding.PNG) | `labuser2` **Mail** tab | Email forwarding is **None** |
+| [`03-retest-delivered.PNG`](03-retest-delivered.PNG) | The retest message in `labuser2`'s inbox | A new message is delivered normally |
 
-| File | What it should show |
-|------|---------------------|
-| `01-message-trace.png` | Message trace result with a delivery status |
-| `02-forwarding.png` | The mailbox forwarding setting |
-| `03-retest-delivered.png` | The retest message in the recipient inbox |
+**Expanded** is the expected status when a message is sent to a distribution list: Exchange expanded the list to its members. Per-member delivery is shown in [05-distribution-list](../05-distribution-list/README.md).
 
-Delete this file's "planned" rows and fill the table when the evidence is captured. Tenant domain must be cropped.
+Tenant domain cropped; no credentials.

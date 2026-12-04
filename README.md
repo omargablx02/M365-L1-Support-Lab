@@ -36,7 +36,7 @@ This repo turns those questions into repeatable runbooks with a clear verificati
 | 03 | [Licenses and group access](runbooks/03-licenses-and-groups.md) | Tested 2026-12-03; group license add/remove evidence captured |
 | 04 | [Shared mailbox and delegation](runbooks/04-shared-mailbox.md) | Tested 2026-12-03; receive and Send as evidence captured |
 | 05 | [Distribution list and delivery](runbooks/05-distribution-list.md) | Tested 2026-12-04; delivery to both members evidenced |
-| 06 | [Mail flow and message trace](runbooks/06-mail-flow.md) | Planned |
+| 06 | [Mail flow and message trace](runbooks/06-mail-flow.md) | Tested 2026-12-05; trace, forwarding, and retest evidenced |
 | 07 | [Service Health triage](runbooks/07-service-health.md) | Tested 2026-12-02 against a real advisory; evidence captured |
 | 08 | [User offboarding](runbooks/08-offboarding.md) | Planned |
 | 09 | [Security baseline audit](security/baseline-audit.md) | In progress |
@@ -65,11 +65,11 @@ Each runbook has a matching evidence folder — see [evidence/README.md](evidenc
 | 03 Licenses and group access | [03-licenses](evidence/03-licenses/README.md) | 6 |
 | 04 Shared mailbox | [04-shared-mailbox](evidence/04-shared-mailbox/README.md) | 5 |
 | 05 Distribution list | [05-distribution-list](evidence/05-distribution-list/README.md) | 3 |
-| 06 Mail flow | [06-mail-flow](evidence/06-mail-flow/README.md) | Planned |
+| 06 Mail flow | [06-mail-flow](evidence/06-mail-flow/README.md) | 3 |
 | 07 Service Health | [07-service-health](evidence/07-service-health/README.md) | 2 |
 
 Each folder has a short README that says what every screenshot proves.
 
 ## Status
 
-Public as of 02-Dec-2026. Runbooks 01, 02, 03, 04, 05, and 07 have tested evidence with screenshots. Runbooks 06 and 08 still need their evidence.
+Public as of 02-Dec-2026. Runbooks 01–07 have tested evidence with screenshots. Runbook 08 still needs its evidence.

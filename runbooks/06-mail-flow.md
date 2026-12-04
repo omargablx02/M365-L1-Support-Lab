@@ -1,11 +1,19 @@
 # 06 — Mail Flow and Message Trace
 
-**Status:** Planned  
+**Status:** Tested 2026-12-05; evidence captured  
+**Last verified:** 2026-12-05  
 **Scope:** Lab tenant only
 
 ## When to use this
 
 A user says an email never arrived, a message was delayed, or mail is being forwarded to the wrong place.
+
+## What was tested
+
+- Ran a message trace for the distribution list test message from `labuser1` to `lab-dl` (04-Dec-2026 12:10 AM).
+- The trace returned one row with status **Expanded**: the distribution list was expanded to its members.
+- Checked `labuser2` mailbox forwarding and confirmed it is **None**.
+- Sent a new direct message from `labuser1` to `labuser2` and confirmed it arrived.
 
 ## Triage order
 
@@ -49,10 +57,10 @@ A user says an email never arrived, a message was delayed, or mail is being forw
 
 | Test | Expected result | Actual result |
 |------|-----------------|---------------|
-| Message trace | Shows the message path |  |
-| Delivery status | Delivered, filtered, or failed with a reason |  |
-| Forwarding | No unexpected forwarding |  |
-| Retest | New message is delivered |  |
+| Message trace | Shows the message path | Passed — one row for `labuser1` → `lab-dl` on 04-Dec-2026 12:10 AM |
+| Delivery status | Delivered, filtered, or failed with a reason | Passed — status **Expanded** (the list was expanded to its members) |
+| Forwarding | No unexpected forwarding | Passed — `labuser2` email forwarding is **None** |
+| Retest | New message is delivered | Passed — a direct message from `labuser1` arrived in `labuser2`'s inbox |
 
 ## Rollback
 
@@ -61,12 +69,17 @@ A user says an email never arrived, a message was delayed, or mail is being forw
 
 ## Evidence
 
-- Sanitized message trace result
-- Sanitized forwarding setting
-- Sanitized retest delivery
+| Step | File |
+|------|------|
+| Message trace result | [`01-message-trace.PNG`](../evidence/06-mail-flow/01-message-trace.PNG) |
+| `labuser2` forwarding is None | [`02-forwarding.PNG`](../evidence/06-mail-flow/02-forwarding.PNG) |
+| Retest message delivered | [`03-retest-delivered.PNG`](../evidence/06-mail-flow/03-retest-delivered.PNG) |
 
 ## Notes and limits
 
 - Message trace availability depends on the tenant and license.
+- The trace can take a few minutes to index a new message.
+- Status **Expanded** is expected for a message sent to a distribution list; use the member inboxes to confirm delivery.
+- The trace requires an admin role that can open the Exchange admin center.
 - Do not claim firewall, SMTP gateway, or email security administration.
 - Crop all real addresses and domains before publishing.
