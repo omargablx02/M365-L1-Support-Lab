@@ -15,6 +15,7 @@ Status and evidence links live in the [main README](../README.md#runbooks), so t
 | [08-offboarding.md](08-offboarding.md) | Offboarding checklist |
 | [10-ndr.md](10-ndr.md) | NDR / undeliverable mail (L2 troubleshooting) |
 | [11-send-on-behalf.md](11-send-on-behalf.md) | Send as vs Send on behalf (L2 troubleshooting) |
+| [12-signin-incident.md](12-signin-incident.md) | Sign-in incident mini-case (L2 troubleshooting) |
 
 ## Structure
 
