@@ -39,7 +39,7 @@ This repo turns those questions into repeatable runbooks with a clear verificati
 | 06 | [Mail flow and message trace](runbooks/06-mail-flow.md) | Tested 2026-12-05; trace, forwarding, and retest evidenced |
 | 07 | [Service Health triage](runbooks/07-service-health.md) | Tested 2026-12-02 against a real advisory; evidence captured |
 | 08 | [User offboarding](runbooks/08-offboarding.md) | Tested 2026-12-05; block, shared mailbox, license removal evidenced |
-| 09 | [Security baseline audit](security/baseline-audit.md) | In progress |
+| 09 | [Security baseline audit](security/baseline-audit.md) | Reviewed 2026-12-05 (read-only); Secure Score, admin roles, and sign-in activity evidenced |
 
 Each runbook has a matching evidence folder — see [evidence/README.md](evidence/README.md).
 
@@ -68,9 +68,10 @@ Each runbook has a matching evidence folder — see [evidence/README.md](evidenc
 | 06 Mail flow | [06-mail-flow](evidence/06-mail-flow/README.md) | 3 |
 | 07 Service Health | [07-service-health](evidence/07-service-health/README.md) | 2 |
 | 08 User offboarding | [08-offboarding](evidence/08-offboarding/README.md) | 7 |
+| 09 Security baseline | [09-security-baseline](evidence/09-security-baseline/README.md) | 4 |
 
 Each folder has a short README that says what every screenshot proves.
 
 ## Status
 
-Public as of 02-Dec-2026. Runbooks 01–08 have tested evidence with screenshots; runbook 09 is in progress.
+Public as of 02-Dec-2026. Runbooks 01–08 plus the read-only 09 security baseline have tested evidence with screenshots.
