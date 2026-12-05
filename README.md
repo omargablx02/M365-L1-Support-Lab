@@ -40,6 +40,7 @@ This repo turns those questions into repeatable runbooks with a clear verificati
 | 07 | [Service Health triage](runbooks/07-service-health.md) | Tested 2026-12-02 against a real advisory; evidence captured |
 | 08 | [User offboarding](runbooks/08-offboarding.md) | Tested 2026-12-05; block, shared mailbox, license removal evidenced |
 | 09 | [Security baseline audit](security/baseline-audit.md) | Reviewed 2026-12-05 (read-only); Secure Score, admin roles, and sign-in activity evidenced |
+| 10 | [NDR / undeliverable mail (L2)](runbooks/10-ndr.md) | Tested 2026-12-05; NDR reason captured |
 
 Each runbook has a matching evidence folder — see [evidence/README.md](evidence/README.md).
 
@@ -69,9 +70,10 @@ Each runbook has a matching evidence folder — see [evidence/README.md](evidenc
 | 07 Service Health | [07-service-health](evidence/07-service-health/README.md) | 2 |
 | 08 User offboarding | [08-offboarding](evidence/08-offboarding/README.md) | 7 |
 | 09 Security baseline | [09-security-baseline](evidence/09-security-baseline/README.md) | 4 |
+| 10 NDR / undeliverable mail | [10-ndr](evidence/10-ndr/README.md) | 1 |
 
 Each folder has a short README that says what every screenshot proves.
 
 ## Status
 
-Public as of 02-Dec-2026. Runbooks 01–08 plus the read-only 09 security baseline have tested evidence with screenshots.
+Public as of 02-Dec-2026. Runbooks 01–08 plus the read-only 09 security baseline have tested evidence with screenshots. L2 troubleshooting runbooks are being added in the same repo (lab only).

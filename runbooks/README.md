@@ -13,6 +13,7 @@ Status and evidence links live in the [main README](../README.md#runbooks), so t
 | [06-mail-flow.md](06-mail-flow.md) | Message trace and forwarding |
 | [07-service-health.md](07-service-health.md) | Service Health triage |
 | [08-offboarding.md](08-offboarding.md) | Offboarding checklist |
+| [10-ndr.md](10-ndr.md) | NDR / undeliverable mail (L2 troubleshooting) |
 
 ## Structure
 
