@@ -41,6 +41,7 @@ This repo turns those questions into repeatable runbooks with a clear verificati
 | 08 | [User offboarding](runbooks/08-offboarding.md) | Tested 2026-12-05; block, shared mailbox, license removal evidenced |
 | 09 | [Security baseline audit](security/baseline-audit.md) | Reviewed 2026-12-05 (read-only); Secure Score, admin roles, and sign-in activity evidenced |
 | 10 | [NDR / undeliverable mail (L2)](runbooks/10-ndr.md) | Tested 2026-12-05; NDR reason captured |
+| 11 | [Send on behalf (L2)](runbooks/11-send-on-behalf.md) | Tested 2026-12-05; delegate-on-behalf result evidenced |
 
 Each runbook has a matching evidence folder — see [evidence/README.md](evidence/README.md).
 
@@ -71,6 +72,7 @@ Each runbook has a matching evidence folder — see [evidence/README.md](evidenc
 | 08 User offboarding | [08-offboarding](evidence/08-offboarding/README.md) | 7 |
 | 09 Security baseline | [09-security-baseline](evidence/09-security-baseline/README.md) | 4 |
 | 10 NDR / undeliverable mail | [10-ndr](evidence/10-ndr/README.md) | 1 |
+| 11 Send on behalf | [11-send-on-behalf](evidence/11-send-on-behalf/README.md) | 3 |
 
 Each folder has a short README that says what every screenshot proves.
 
