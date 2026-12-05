@@ -1,12 +1,18 @@
 # 02 — Sign-in and Password Troubleshooting
 
-**Status:** Tested 2026-12-02; evidence captured  
-**Last verified:** 2026-12-02  
+**Status:** Tested 2026-12-02 and 2026-12-05; block/unblock and password reset evidenced  
+**Last verified:** 2026-12-05  
 **Scope:** Lab tenant only
 
 ## When to use this
 
 A user cannot sign in, is blocked, forgot the password, or reports an unexpected sign-in prompt.
+
+## What was tested
+
+- Checked Service Health for an active incident.
+- Blocked and unblocked a lab user and recorded the messages the user sees.
+- Reset a lab user's password with a forced change at next sign-in and confirmed the new sign-in.
 
 ## Triage order
 
@@ -60,7 +66,7 @@ A user cannot sign in, is blocked, forgot the password, or reports an unexpected
 | Service Health | No unexplained platform incident | Passed — no active incident; advisories only (see runbook 07) |
 | Blocked user | Sign-in is denied | Passed — sign-in showed "Your account has been locked. Contact your support person to unlock it, then try again." |
 | Unblocked user | Sign-in works again | Passed — account unblocked, then signed in and received mail |
-| Password reset | User can sign in with the new password | Not tested in this pass |
+| Password reset | User can sign in with the new password | Passed — admin reset with **Require change at next sign-in**; the user changed the password and signed in to Outlook |
 | License | User still has the required license | Passed — Microsoft 365 Business Basic inherited through the licensing group |
 
 ## Rollback
@@ -78,6 +84,8 @@ A user cannot sign in, is blocked, forgot the password, or reports an unexpected
 | User sign-in denied | [`03-blocked-signin.PNG`](../evidence/02-sign-in/03-blocked-signin.PNG) |
 | Admin view after unblock | [`04-unblocked-account.PNG`](../evidence/02-sign-in/04-unblocked-account.PNG) |
 | Sign-in restored and mail received | [`05-signin-restored.PNG`](../evidence/02-sign-in/05-signin-restored.PNG) |
+| Password change required after reset | [`06-password-change-required.PNG`](../evidence/02-sign-in/06-password-change-required.PNG) |
+| Signed in after the password change | [`07-signin-after-reset.PNG`](../evidence/02-sign-in/07-signin-after-reset.PNG) |
 
 ## Notes and limits
 
@@ -91,6 +99,8 @@ A user cannot sign in, is blocked, forgot the password, or reports an unexpected
 - The blocked user sees: *"Your account has been locked. Contact your support person to unlock it, then try again."*
 - The unblock confirmation says changes may take up to 15 minutes to apply; in this lab the user could sign in again shortly after.
 - Blocking does not stop mail delivery to the mailbox and does not delete data.
+- After an admin password reset with **Require this user to change their password when they first sign in**, the user saw **Update your password** and could sign in normally after setting a new one.
+- The temporary password was never captured in a screenshot or written to the repository.
 - During first sign-in, one lab user registered **Microsoft Authenticator** on a mobile device.
 - This is user-driven MFA registration, not a tenant-wide MFA policy and not Conditional Access.
 - Evidence to keep: a sanitized **Security info** page showing the method name only. Do not capture QR codes, verification codes, phone numbers, or email addresses.

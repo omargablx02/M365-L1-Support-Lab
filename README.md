@@ -32,7 +32,7 @@ This repo turns those questions into repeatable runbooks with a clear verificati
 | # | Runbook | Status |
 |---|---------|--------|
 | 01 | [User onboarding](runbooks/01-onboarding.md) | Tested 2026-12-02; evidence captured |
-| 02 | [Sign-in and password troubleshooting](runbooks/02-sign-in-and-password.md) | Tested 2026-12-02; block/unblock + sign-in evidence; password reset not tested |
+| 02 | [Sign-in and password troubleshooting](runbooks/02-sign-in-and-password.md) | Tested 2026-12-02 and 2026-12-05; block/unblock, password reset, and sign-in evidenced |
 | 03 | [Licenses and group access](runbooks/03-licenses-and-groups.md) | Tested 2026-12-03; group license add/remove evidence captured |
 | 04 | [Shared mailbox and delegation](runbooks/04-shared-mailbox.md) | Tested 2026-12-03; receive and Send as evidence captured |
 | 05 | [Distribution list and delivery](runbooks/05-distribution-list.md) | Tested 2026-12-04; delivery to both members evidenced |
@@ -61,7 +61,7 @@ Each runbook has a matching evidence folder — see [evidence/README.md](evidenc
 | Runbook | Evidence folder | Screenshots |
 |---------|-----------------|-------------|
 | 01 Onboarding | [01-onboarding](evidence/01-onboarding/README.md) | 5 |
-| 02 Sign-in and password | [02-sign-in](evidence/02-sign-in/README.md) | 5 |
+| 02 Sign-in and password | [02-sign-in](evidence/02-sign-in/README.md) | 7 |
 | 03 Licenses and group access | [03-licenses](evidence/03-licenses/README.md) | 6 |
 | 04 Shared mailbox | [04-shared-mailbox](evidence/04-shared-mailbox/README.md) | 5 |
 | 05 Distribution list | [05-distribution-list](evidence/05-distribution-list/README.md) | 3 |
