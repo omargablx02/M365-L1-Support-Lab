@@ -67,7 +67,7 @@ Each runbook has a matching evidence folder — see [evidence/README.md](evidenc
 | 05 Distribution list | [05-distribution-list](evidence/05-distribution-list/README.md) | 3 |
 | 06 Mail flow | [06-mail-flow](evidence/06-mail-flow/README.md) | 3 |
 | 07 Service Health | [07-service-health](evidence/07-service-health/README.md) | 2 |
-| 08 User offboarding | [08-offboarding](evidence/08-offboarding/README.md) | 5 |
+| 08 User offboarding | [08-offboarding](evidence/08-offboarding/README.md) | 7 |
 
 Each folder has a short README that says what every screenshot proves.
 
