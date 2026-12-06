@@ -16,6 +16,7 @@ One folder per runbook. Each folder has a short README that says what every scre
 | 10 NDR / undeliverable mail | [10-ndr](10-ndr/README.md) | 1 |
 | 11 Send on behalf | [11-send-on-behalf](11-send-on-behalf/README.md) | 3 |
 | 12 Sign-in incident | [12-signin-incident](12-signin-incident/README.md) | 1 |
+| 13 DL sender restriction | [13-dl-restricted](13-dl-restricted/README.md) | 5 |
 
 ## Naming
 

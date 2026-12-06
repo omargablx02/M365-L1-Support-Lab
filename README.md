@@ -43,6 +43,7 @@ This repo turns those questions into repeatable runbooks with a clear verificati
 | 10 | [NDR / undeliverable mail (L2)](runbooks/10-ndr.md) | Tested 2026-12-05; NDR reason captured |
 | 11 | [Send on behalf (L2)](runbooks/11-send-on-behalf.md) | Tested 2026-12-05; delegate-on-behalf result evidenced |
 | 12 | [Sign-in incident mini-case (L2)](runbooks/12-signin-incident.md) | Reviewed 2026-12-05; log failures correlated with blocked-account evidence |
+| 13 | [DL sender restriction (L2)](runbooks/13-dl-restricted.md) | Tested 2026-12-06; restricted sender blocked, setting restored, delivery confirmed |
 
 Each runbook has a matching evidence folder — see [evidence/README.md](evidence/README.md).
 
@@ -75,6 +76,7 @@ Each runbook has a matching evidence folder — see [evidence/README.md](evidenc
 | 10 NDR / undeliverable mail | [10-ndr](evidence/10-ndr/README.md) | 1 |
 | 11 Send on behalf | [11-send-on-behalf](evidence/11-send-on-behalf/README.md) | 3 |
 | 12 Sign-in incident | [12-signin-incident](evidence/12-signin-incident/README.md) | 1 |
+| 13 DL sender restriction | [13-dl-restricted](evidence/13-dl-restricted/README.md) | 5 |
 
 Each folder has a short README that says what every screenshot proves.
 
