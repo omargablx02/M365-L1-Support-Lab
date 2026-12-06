@@ -45,6 +45,7 @@ This repo turns those questions into repeatable runbooks with a clear verificati
 | 12 | [Sign-in incident mini-case (L2)](runbooks/12-signin-incident.md) | Reviewed 2026-12-05; log failures correlated with blocked-account evidence |
 | 13 | [DL sender restriction (L2)](runbooks/13-dl-restricted.md) | Tested 2026-12-06; restricted sender blocked, setting restored, delivery confirmed |
 | 14 | [Missing mail caused by inbox rule (L2)](runbooks/14-inbox-rule-missing-mail.md) | Tested 2026-12-06; rule moved mail to Junk, removed, delivery confirmed |
+| 15 | [Automatic replies / OOF](runbooks/15-auto-reply-oof.md) | Tested 2026-12-06; OOF enabled, auto-reply received, OOF disabled |
 
 Each runbook has a matching evidence folder — see [evidence/README.md](evidence/README.md).
 
@@ -79,9 +80,10 @@ Each runbook has a matching evidence folder — see [evidence/README.md](evidenc
 | 12 Sign-in incident | [12-signin-incident](evidence/12-signin-incident/README.md) | 1 |
 | 13 DL sender restriction | [13-dl-restricted](evidence/13-dl-restricted/README.md) | 5 |
 | 14 Inbox rule / missing mail | [14-inbox-rule](evidence/14-inbox-rule/README.md) | 4 |
+| 15 Auto-reply / OOF | [15-auto-reply](evidence/15-auto-reply/README.md) | 3 |
 
 Each folder has a short README that says what every screenshot proves.
 
 ## Status
 
-Public as of 02-Dec-2026. Runbooks 01-08 and the read-only 09 security baseline have tested evidence with screenshots. L2 troubleshooting runbooks (10-14) are also documented with evidence (lab only).
+Public as of 02-Dec-2026. Runbooks 01-08 and the read-only 09 security baseline have tested evidence with screenshots. Additional troubleshooting runbooks (10-15) are also documented with evidence (lab only).
