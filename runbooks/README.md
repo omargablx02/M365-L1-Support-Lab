@@ -17,6 +17,7 @@ Status and evidence links live in the [main README](../README.md#runbooks), so t
 | [11-send-on-behalf.md](11-send-on-behalf.md) | Send as vs Send on behalf (L2 troubleshooting) |
 | [12-signin-incident.md](12-signin-incident.md) | Sign-in incident mini-case (L2 troubleshooting) |
 | [13-dl-restricted.md](13-dl-restricted.md) | Distribution list sender restriction (L2 troubleshooting) |
+| [14-inbox-rule-missing-mail.md](14-inbox-rule-missing-mail.md) | Missing mail caused by inbox rule (L2 troubleshooting) |
 
 ## Structure
 
