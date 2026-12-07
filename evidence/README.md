@@ -21,6 +21,7 @@ One folder per runbook. Each folder has a short README that says what every scre
 | 15 Auto-reply / OOF | [15-auto-reply](15-auto-reply/README.md) | 3 |
 | 16 Teams basics | [16-teams-basics](16-teams-basics/README.md) | 2 |
 | 17 SharePoint basics | [17-sharepoint-basics](17-sharepoint-basics/README.md) | 3 |
+| 18 Exchange basics | [18-exchange-basics](18-exchange-basics/README.md) | 3 |
 
 ## Naming
 

@@ -21,6 +21,7 @@ Status and evidence links live in the [main README](../README.md#runbooks), so t
 | [15-auto-reply-oof.md](15-auto-reply-oof.md) | Automatic replies / out of office |
 | [16-teams-basics.md](16-teams-basics.md) | Teams basics (team, members, channel message) |
 | [17-sharepoint-basics.md](17-sharepoint-basics.md) | SharePoint basics (team site, folder, file) |
+| [18-exchange-basics.md](18-exchange-basics.md) | Exchange basics (mailbox overview, delegation, email apps) |
 
 ## Structure
 
