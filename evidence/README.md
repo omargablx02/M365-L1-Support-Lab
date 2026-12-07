@@ -23,6 +23,7 @@ One folder per runbook. Each folder has a short README that says what every scre
 | 17 SharePoint basics | [17-sharepoint-basics](17-sharepoint-basics/README.md) | 3 |
 | 18 Exchange basics | [18-exchange-basics](18-exchange-basics/README.md) | 3 |
 | 19 OWA access toggle | [19-owa-access](19-owa-access/README.md) | 4 |
+| 20 Audit log status check | [20-audit-log](20-audit-log/README.md) | 1 |
 
 ## Naming
 
