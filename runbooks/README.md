@@ -19,6 +19,7 @@ Status and evidence links live in the [main README](../README.md#runbooks), so t
 | [13-dl-restricted.md](13-dl-restricted.md) | Distribution list sender restriction (L2 troubleshooting) |
 | [14-inbox-rule-missing-mail.md](14-inbox-rule-missing-mail.md) | Missing mail caused by inbox rule (L2 troubleshooting) |
 | [15-auto-reply-oof.md](15-auto-reply-oof.md) | Automatic replies / out of office |
+| [16-teams-basics.md](16-teams-basics.md) | Teams basics (team, members, channel message) |
 
 ## Structure
 

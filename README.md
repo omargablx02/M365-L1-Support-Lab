@@ -46,6 +46,7 @@ This repo turns those questions into repeatable runbooks with a clear verificati
 | 13 | [DL sender restriction (L2)](runbooks/13-dl-restricted.md) | Tested 2026-12-06; restricted sender blocked, setting restored, delivery confirmed |
 | 14 | [Missing mail caused by inbox rule (L2)](runbooks/14-inbox-rule-missing-mail.md) | Tested 2026-12-06; rule moved mail to Junk, removed, delivery confirmed |
 | 15 | [Automatic replies / OOF](runbooks/15-auto-reply-oof.md) | Tested 2026-12-06; OOF enabled, auto-reply received, OOF disabled |
+| 16 | [Teams basics](runbooks/16-teams-basics.md) | Tested 2026-12-07; private team created, members added, channel message posted |
 
 Each runbook has a matching evidence folder — see [evidence/README.md](evidence/README.md).
 
@@ -81,6 +82,7 @@ Each runbook has a matching evidence folder — see [evidence/README.md](evidenc
 | 13 DL sender restriction | [13-dl-restricted](evidence/13-dl-restricted/README.md) | 5 |
 | 14 Inbox rule / missing mail | [14-inbox-rule](evidence/14-inbox-rule/README.md) | 4 |
 | 15 Auto-reply / OOF | [15-auto-reply](evidence/15-auto-reply/README.md) | 3 |
+| 16 Teams basics | [16-teams-basics](evidence/16-teams-basics/README.md) | 2 |
 
 Each folder has a short README that says what every screenshot proves.
 

@@ -19,6 +19,7 @@ One folder per runbook. Each folder has a short README that says what every scre
 | 13 DL sender restriction | [13-dl-restricted](13-dl-restricted/README.md) | 5 |
 | 14 Inbox rule / missing mail | [14-inbox-rule](14-inbox-rule/README.md) | 4 |
 | 15 Auto-reply / OOF | [15-auto-reply](15-auto-reply/README.md) | 3 |
+| 16 Teams basics | [16-teams-basics](16-teams-basics/README.md) | 2 |
 
 ## Naming
 
