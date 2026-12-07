@@ -25,6 +25,7 @@ Status and evidence links live in the [main README](../README.md#runbooks), so t
 | [19-owa-access-toggle.md](19-owa-access-toggle.md) | Outlook on the web (OWA) access toggle (change + rollback) |
 | [20-audit-log-status.md](20-audit-log-status.md) | Audit log search / recording status check (read-only) |
 | [21-calendar-sharing.md](21-calendar-sharing.md) | Calendar sharing (Outlook) |
+| [22-sharepoint-recycle-bin.md](22-sharepoint-recycle-bin.md) | SharePoint file delete and restore (Recycle bin) |
 
 ## Structure
 
