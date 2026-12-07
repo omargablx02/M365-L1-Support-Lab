@@ -49,6 +49,7 @@ This repo turns those questions into repeatable runbooks with a clear verificati
 | 16 | [Teams basics](runbooks/16-teams-basics.md) | Tested 2026-12-07; private team created, members added, channel message posted |
 | 17 | [SharePoint basics](runbooks/17-sharepoint-basics.md) | Tested 2026-12-07; team site found, folder and Word file created |
 | 18 | [Exchange basics](runbooks/18-exchange-basics.md) | Tested 2026-12-07; mailbox overview, delegation, and email app settings reviewed |
+| 19 | [OWA access toggle (change + rollback)](runbooks/19-owa-access-toggle.md) | Tested 2026-12-07; OWA disabled, access failed, OWA restored |
 
 Each runbook has a matching evidence folder — see [evidence/README.md](evidence/README.md).
 
@@ -87,6 +88,7 @@ Each runbook has a matching evidence folder — see [evidence/README.md](evidenc
 | 16 Teams basics | [16-teams-basics](evidence/16-teams-basics/README.md) | 2 |
 | 17 SharePoint basics | [17-sharepoint-basics](evidence/17-sharepoint-basics/README.md) | 3 |
 | 18 Exchange basics | [18-exchange-basics](evidence/18-exchange-basics/README.md) | 3 |
+| 19 OWA access toggle | [19-owa-access](evidence/19-owa-access/README.md) | 4 |
 
 Each folder has a short README that says what every screenshot proves.
 
