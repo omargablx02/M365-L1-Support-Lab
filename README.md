@@ -100,4 +100,4 @@ Each folder has a short README that says what every screenshot proves.
 
 ## Status
 
-Public as of 02-Dec-2026. Runbooks 01-08 and the read-only 09 security baseline have tested evidence with screenshots. Additional troubleshooting runbooks (10-15) are also documented with evidence (lab only).
+Public as of 02-Dec-2026. Runbooks 01-08 and the read-only 09 security baseline have tested evidence with screenshots. Additional runbooks (10-22) are also documented with evidence (lab only).
