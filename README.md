@@ -53,6 +53,7 @@ This repo turns those questions into repeatable runbooks with a clear verificati
 | 20 | [Audit log status check (read-only)](runbooks/20-audit-log-status.md) | Checked 2026-12-07; recording status warning captured, no changes made |
 | 21 | [Calendar sharing](runbooks/21-calendar-sharing.md) | Tested 2026-12-07; calendar shared and opened by recipient |
 | 22 | [SharePoint file delete and restore](runbooks/22-sharepoint-recycle-bin.md) | Tested 2026-12-07; file deleted, found in Recycle bin, restored |
+| 23 | [Admin portals & identity map (MS-100 V06)](runbooks/23-admin-portals-identity-map.md) | Reviewed 2026-12-08; admin portals mapped, read-only (no hybrid identity changes) |
 
 Each runbook has a matching evidence folder — see [evidence/README.md](evidence/README.md).
 
@@ -95,6 +96,7 @@ Each runbook has a matching evidence folder — see [evidence/README.md](evidenc
 | 20 Audit log status check | [20-audit-log](evidence/20-audit-log/README.md) | 1 |
 | 21 Calendar sharing | [21-calendar-sharing](evidence/21-calendar-sharing/README.md) | 2 |
 | 22 SharePoint recycle bin restore | [22-sharepoint-recycle-bin](evidence/22-sharepoint-recycle-bin/README.md) | 3 |
+| 23 Admin portals & identity map | [23-admin-portals-identity](evidence/23-admin-portals-identity/README.md) | 6 |
 
 Each folder has a short README that says what every screenshot proves.
 

@@ -26,6 +26,7 @@ One folder per runbook. Each folder has a short README that says what every scre
 | 20 Audit log status check | [20-audit-log](20-audit-log/README.md) | 1 |
 | 21 Calendar sharing | [21-calendar-sharing](21-calendar-sharing/README.md) | 2 |
 | 22 SharePoint recycle bin restore | [22-sharepoint-recycle-bin](22-sharepoint-recycle-bin/README.md) | 3 |
+| 23 Admin portals & identity map | [23-admin-portals-identity](23-admin-portals-identity/README.md) | 6 |
 
 ## Naming
 

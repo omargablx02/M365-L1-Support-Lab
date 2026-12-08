@@ -26,6 +26,7 @@ Status and evidence links live in the [main README](../README.md#runbooks), so t
 | [20-audit-log-status.md](20-audit-log-status.md) | Audit log search / recording status check (read-only) |
 | [21-calendar-sharing.md](21-calendar-sharing.md) | Calendar sharing (Outlook) |
 | [22-sharepoint-recycle-bin.md](22-sharepoint-recycle-bin.md) | SharePoint file delete and restore (Recycle bin) |
+| [23-admin-portals-identity-map.md](23-admin-portals-identity-map.md) | Admin portals & identity map (MS-100 V06, read-only) |
 
 ## Structure
 
