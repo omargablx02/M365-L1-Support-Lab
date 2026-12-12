@@ -55,6 +55,7 @@ This repo turns those questions into repeatable runbooks with a clear verificati
 | 22 | [SharePoint file delete and restore](runbooks/22-sharepoint-recycle-bin.md) | Tested 2026-12-07; file deleted, found in Recycle bin, restored |
 | 23 | [Admin portals & identity map (MS-100 V06)](runbooks/23-admin-portals-identity-map.md) | Reviewed 2026-12-08; admin portals mapped, read-only (no hybrid identity changes) |
 | 25 | [Add domain name (MS-100 V07, read-only)](runbooks/25-add-domain-name.md) | Reviewed 2026-12-12; org info and domains pages reviewed, no domain added/verified |
+| 26 | [Billing, health & support (MS-100 V08, read-only)](runbooks/26-billing-health-support.md) | Reviewed 2026-12-12; billing/health/support areas reviewed (notes), no changes/purchases |
 
 Each runbook has a matching evidence folder — see [evidence/README.md](evidence/README.md).
 

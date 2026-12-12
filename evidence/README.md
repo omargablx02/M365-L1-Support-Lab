@@ -29,6 +29,7 @@ One folder per runbook. Each folder has a short README that says what every scre
 | 23 Admin portals & identity map | [23-admin-portals-identity](23-admin-portals-identity/README.md) | 6 |
 | 24 Entra Connect sync (lab) | [24-entra-connect-sync](24-entra-connect-sync/) | 1 (in progress) |
 | 25 Add domain name (read-only) | [25-add-domain](25-add-domain/README.md) | 2 |
+| 26 Billing, health & support (read-only) | [26-billing-health-support](26-billing-health-support/README.md) | 0 (notes only) |
 
 ## Naming
 
