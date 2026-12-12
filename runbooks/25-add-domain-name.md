@@ -7,6 +7,7 @@
 ## Source (study)
 
 - Video: MS-100 V07 - "07 Microsoft365 MS 100 Add Domain Name By Khaled Rezk | Arabic" (user-provided)
+- Link: https://www.youtube.com/watch?v=JRz6-60cH1c&list=PLJU57i8PATZXphXsNca5pfj8hN78kFCKO&index=7
 
 ## What the video covered (as noted)
 
