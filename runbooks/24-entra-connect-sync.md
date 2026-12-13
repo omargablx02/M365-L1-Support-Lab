@@ -54,6 +54,7 @@ A hybrid setup question such as: "why does an on-prem AD user not appear in Micr
 | First sync cycle | Initial sync completes without blocking error | Passed - `Start-ADSyncSyncCycle -PolicyType Delta` returned `Success`, all run profiles `success` |
 | Sync scope | Only `LabSync` objects synced | Passed - exported policy shows inclusion `OU=LabSync,DC=bash,DC=local` only |
 | Test user in tenant | Synced user visible in Microsoft Entra admin center | Passed 2026-12-13 - user `syncuser1` listed with `On-premises sync enabled` = `Yes` (evidence 03) |
+| On-premises attributes | User shows on-premises values and a real last sync time | Passed - `On-premises sync enabled` = `Yes`, last sync `Dec 13, 2026, 3:33 PM`, UPN `su1@bash.local`, domain `bash.local` (evidence 05) |
 
 ## Rollback
 
@@ -71,6 +72,7 @@ A hybrid setup question such as: "why does an on-prem AD user not appear in Micr
 | Optional features: `Password hash synchronization` only | [`02c-optional-features.PNG`](../evidence/24-entra-connect-sync/02c-optional-features.PNG) |
 | Configuration summary (sanitized) | [`02-sync-policy-summary.md`](../evidence/24-entra-connect-sync/02-sync-policy-summary.md) |
 | Synced user visible in the tenant | [`03-sync-verified.PNG`](../evidence/24-entra-connect-sync/03-sync-verified.PNG) |
+| On-premises attributes of the synced user (last sync time, UPN, domain) | [`05-onprem-attributes.PNG`](../evidence/24-entra-connect-sync/05-onprem-attributes.PNG) |
 | Connector space objects (5 distinguished names) | [`04-connector-space.PNG`](../evidence/24-entra-connect-sync/04-connector-space.PNG) |
 
 ## Notes and limits
