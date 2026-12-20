@@ -56,7 +56,7 @@ This repo turns those questions into repeatable runbooks with a clear verificati
 | 23 | [Admin portals & identity map (MS-100 V06)](runbooks/23-admin-portals-identity-map.md) | Reviewed 2026-12-08; admin portals mapped, read-only (no hybrid identity changes) |
 | 24 | [Entra Connect sync (lab)](runbooks/24-entra-connect-sync.md) | Tested 2026-12-13; Entra Connect PHS, OU-scoped to `LabSync`, synced user verified in tenant |
 | 25 | [Add domain name (MS-100 V07, read-only)](runbooks/25-add-domain-name.md) | Reviewed 2026-12-12; org info and domains pages reviewed, no domain added/verified |
-| 26 | [Billing, health & support (MS-100 V08, read-only)](runbooks/26-billing-health-support.md) | Reviewed 2026-12-12; billing/health/support areas reviewed (notes), no changes/purchases |
+| 26 | [Billing, health & support (MS-100 V08, read-only)](runbooks/26-billing-health-support.md) | Reviewed 2026-12-12; read-only evidence captured 2026-12-13 (Your products, Licenses, Message center) |
 
 Each runbook has a matching evidence folder — see [evidence/README.md](evidence/README.md).
 
@@ -101,6 +101,7 @@ Each runbook has a matching evidence folder — see [evidence/README.md](evidenc
 | 22 SharePoint recycle bin restore | [22-sharepoint-recycle-bin](evidence/22-sharepoint-recycle-bin/README.md) | 3 |
 | 23 Admin portals & identity map | [23-admin-portals-identity](evidence/23-admin-portals-identity/README.md) | 6 |
 | 25 Add domain name (read-only) | [25-add-domain](evidence/25-add-domain/README.md) | 2 |
+| 26 Billing, health & support (read-only) | [26-billing-health-support](evidence/26-billing-health-support/README.md) | 3 |
 
 Each folder has a short README that says what every screenshot proves.
 
