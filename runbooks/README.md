@@ -13,6 +13,7 @@ Status and evidence links live in the [main README](../README.md#runbooks), so t
 | [06-mail-flow.md](06-mail-flow.md) | Message trace and forwarding |
 | [07-service-health.md](07-service-health.md) | Service Health triage |
 | [08-offboarding.md](08-offboarding.md) | Offboarding checklist |
+| [09-security-baseline.md](../security/baseline-audit.md) | Security baseline audit (read-only) |
 | [10-ndr.md](10-ndr.md) | NDR / undeliverable mail (L2 troubleshooting) |
 | [11-send-on-behalf.md](11-send-on-behalf.md) | Send as vs Send on behalf (L2 troubleshooting) |
 | [12-signin-incident.md](12-signin-incident.md) | Sign-in incident mini-case (L2 troubleshooting) |
@@ -27,6 +28,9 @@ Status and evidence links live in the [main README](../README.md#runbooks), so t
 | [21-calendar-sharing.md](21-calendar-sharing.md) | Calendar sharing (Outlook) |
 | [22-sharepoint-recycle-bin.md](22-sharepoint-recycle-bin.md) | SharePoint file delete and restore (Recycle bin) |
 | [23-admin-portals-identity-map.md](23-admin-portals-identity-map.md) | Admin portals & identity map (MS-100 V06, read-only) |
+| [24-entra-connect-sync.md](24-entra-connect-sync.md) | Entra Connect PHS sync scoped to `LabSync` (lab) |
+| [25-add-domain-name.md](25-add-domain-name.md) | Add domain name pages reviewed (read-only) |
+| [26-billing-health-support.md](26-billing-health-support.md) | Billing, health & support pages reviewed (read-only) |
 
 ## Structure
 

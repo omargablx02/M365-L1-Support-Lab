@@ -33,7 +33,7 @@ A hybrid setup question such as: "why does an on-prem AD user not appear in Micr
 
 1. Confirm the DC is up and the OU/test user are present:
    `Get-ADOrganizationalUnit -Filter "Name -eq 'LabSync'"`
-   `Get-ADUser -Filter * -SearchBase "OU=LabSync,DC=<lab>,DC=<local>"`
+   `Get-ADUser -Filter * -SearchBase "OU=LabSync,DC=bash,DC=local"`
 2. On the server, run the Entra Connect installer and choose **Customize** (not Express).
 3. Install required components, then **Connect to Microsoft Entra ID** and sign in with the lab tenant global admin.
 4. On **Connect your directories**, add the on-prem AD forest (create a new AD account for sync).
