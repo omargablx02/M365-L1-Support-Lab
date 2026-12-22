@@ -1,7 +1,7 @@
 # 26 - Billing, Health & Support (MS-100 V08, Read-only)
 
-**Status:** Reviewed 2026-12-12; notes only (read-only, no screenshots captured)  
-**Last verified:** 2026-12-12  
+**Status:** Reviewed 2026-12-12; read-only evidence captured 2026-12-13  
+**Last verified:** 2026-12-13  
 **Scope:** Lab tenant only (read-only orientation)
 
 ## Source (study)
@@ -26,6 +26,9 @@
 ## What was checked in the lab (read-only)
 
 - Microsoft 365 Admin mobile app was installed and signed in on mobile (lab). Admin Center mobile view was observed (limited areas such as Exchange/Teams and users). No screenshot captured in repo.
+- Opened Microsoft 365 admin center > Billing > Your products.
+- Opened Microsoft 365 admin center > Billing > Licenses.
+- Opened Microsoft 365 admin center > Health > Message center.
 - Billing/Health/Support areas were reviewed as study notes from the video; no purchases, no billing changes, and no support ticket was submitted as part of this repo evidence.
 
 No tenant billing settings were changed. No purchase was made. No support request was created.
@@ -35,19 +38,24 @@ No tenant billing settings were changed. No purchase was made. No support reques
 | Check | Expected result | Actual result |
 |------|-----------------|---------------|
 | Admin mobile app sign-in (lab) | App opens and shows admin areas available on mobile | Passed (user-reported); no screenshot captured |
-| Your products page | Shows subscription/product details | Reviewed (study/read-only) |
-| Licenses page | Shows available/assigned licenses | Reviewed (study/read-only) |
-| Bills & payments / Billing accounts / Payment methods / Billing notifications | Pages show billing-related info/settings | Reviewed (study/read-only) |
-| Support / View service requests | Support request flow and request tracking visible | Reviewed (study/read-only) |
-| Health > Message center | Service update messages visible | Reviewed (study/read-only) |
+| Your products page | Page opens and shows subscription/product details | Passed - page opened (screenshot captured, sensitive data blurred/cropped) |
+| Licenses page | Page opens and shows available/assigned licenses | Passed - page opened (screenshot captured, sensitive data blurred/cropped) |
+| Message center page | Page opens and shows service update messages | Passed - page opened (screenshot captured, sensitive data blurred/cropped) |
+| Bills & payments / Billing accounts / Payment methods / Billing notifications | Pages show billing-related info/settings | Reviewed (study/read-only, no screenshots) |
+| Support / View service requests | Support request flow and request tracking visible | Reviewed (study/read-only, no screenshots) |
 
 ## Evidence
 
-No screenshots captured for this runbook yet.
+| Step | File |
+|------|------|
+| Your products page | [`01-your-products.PNG`](../evidence/26-billing-health-support/01-your-products.PNG) |
+| Licenses page | [`02-licenses.PNG`](../evidence/26-billing-health-support/02-licenses.PNG) |
+| Message center page | [`03-message-center.PNG`](../evidence/26-billing-health-support/03-message-center.PNG) |
 
 ## Notes and limits
 
-- Read-only study/notes runbook. No billing, payment, purchase, or tenant configuration changes were made.
+- Read-only study runbook. No billing, payment, purchase, or tenant configuration changes were made.
 - Cloud Shell was not used because the lab showed "No valid subscriptions found".
 - "Purchase services" was mentioned in the video but was not located/used in this lab.
-- Mobile Admin app observation was user-reported; capture a sanitized screenshot if evidence is needed later.
+- Mobile Admin app observation was user-reported; no mobile screenshot captured.
+- Screenshots were cropped/blurred to remove tenant/billing/personal data.

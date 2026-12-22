@@ -26,6 +26,9 @@ This repo turns those questions into repeatable runbooks with a clear verificati
 - Service Health checks
 - Read-only security baseline review
 - One lab user registered Microsoft Authenticator during first sign-in (user registration, not tenant-wide enforcement)
+- Exchange, Teams, SharePoint, and Outlook on the web (OWA) basics
+- Entra Connect PHS sync scoped to the lab OU `LabSync`
+- Read-only admin portals, domain-name, and billing/health reviews
 
 ## Runbooks
 
@@ -56,7 +59,7 @@ This repo turns those questions into repeatable runbooks with a clear verificati
 | 23 | [Admin portals & identity map (MS-100 V06)](runbooks/23-admin-portals-identity-map.md) | Reviewed 2026-12-08; admin portals mapped, read-only (no hybrid identity changes) |
 | 24 | [Entra Connect sync (lab)](runbooks/24-entra-connect-sync.md) | Tested 2026-12-13; Entra Connect PHS, OU-scoped to `LabSync`, synced user verified in tenant |
 | 25 | [Add domain name (MS-100 V07, read-only)](runbooks/25-add-domain-name.md) | Reviewed 2026-12-12; org info and domains pages reviewed, no domain added/verified |
-| 26 | [Billing, health & support (MS-100 V08, read-only)](runbooks/26-billing-health-support.md) | Reviewed 2026-12-12; billing/health/support areas reviewed (notes), no changes/purchases |
+| 26 | [Billing, health & support (MS-100 V08, read-only)](runbooks/26-billing-health-support.md) | Reviewed 2026-12-12; read-only evidence captured 2026-12-13 (Your products, Licenses, Message center) |
 
 Each runbook has a matching evidence folder — see [evidence/README.md](evidence/README.md).
 
@@ -70,7 +73,7 @@ Each runbook has a matching evidence folder — see [evidence/README.md](evidenc
 ## Evidence rules
 
 - Screenshots are cropped or blurred to remove the tenant domain, email addresses, and any personal data.
-- No credentials, recovery codes, billing pages, or license keys are committed.
+- No payment methods, card numbers, billing addresses, invoice data, license keys, credentials, or recovery codes are committed.
 - Each runbook has a verification section; a screenshot of a menu is not proof that the task worked.
 
 ## Evidence
@@ -100,10 +103,12 @@ Each runbook has a matching evidence folder — see [evidence/README.md](evidenc
 | 21 Calendar sharing | [21-calendar-sharing](evidence/21-calendar-sharing/README.md) | 2 |
 | 22 SharePoint recycle bin restore | [22-sharepoint-recycle-bin](evidence/22-sharepoint-recycle-bin/README.md) | 3 |
 | 23 Admin portals & identity map | [23-admin-portals-identity](evidence/23-admin-portals-identity/README.md) | 6 |
+| 24 Entra Connect sync (lab) | [24-entra-connect-sync](evidence/24-entra-connect-sync/README.md) | 7 |
 | 25 Add domain name (read-only) | [25-add-domain](evidence/25-add-domain/README.md) | 2 |
+| 26 Billing, health & support (read-only) | [26-billing-health-support](evidence/26-billing-health-support/README.md) | 3 |
 
 Each folder has a short README that says what every screenshot proves.
 
 ## Status
 
-Public as of 02-Dec-2026. Runbooks 01-08 and the read-only 09 security baseline have tested evidence with screenshots. Additional runbooks (10-22) are also documented with evidence (lab only).
+Public as of 02-Dec-2026. Runbooks 01-08 and the read-only 09 security baseline have tested evidence with screenshots. Runbooks 10-22 are also documented with evidence (lab only); 23-26 cover admin portals, Entra Connect sync, domains and billing/health (24 tested, 23/25/26 read-only).

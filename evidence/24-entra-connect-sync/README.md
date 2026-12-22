@@ -14,4 +14,4 @@
 | [`05-onprem-attributes.PNG`](05-onprem-attributes.PNG) | Entra admin center: `On-premises` block for `syncuser1` - sync enabled `Yes`, last sync `Dec 13, 2026, 3:33 PM`, UPN `su1@bash.local`, domain `bash.local` | The object is synced from the on-premises directory with a real sync timestamp. The DN column is truncated in the UI; the full DN is shown in `04-connector-space.PNG` |
 | [`04-connector-space.PNG`](04-connector-space.PNG) | Synchronization Service Manager: connector space for `bash.local` (5 distinguished names) | The connector imported only the expected scoped objects |
 
-Lab domain/tenant names cropped or blurred.
+Lab domain `bash.local` is a fictional lab domain and is visible in these screenshots; it is not redacted.
