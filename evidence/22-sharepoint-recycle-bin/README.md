@@ -10,3 +10,7 @@
 | [`03-file-restored.PNG`](03-file-restored.PNG) | `Lab-Docs` after restore | The file was restored to the original location |
 
 Tenant domain cropped.
+## Diagram
+
+- [22-sharepoint-recycle-bin-diagram.svg](22-sharepoint-recycle-bin-diagram.svg)
+

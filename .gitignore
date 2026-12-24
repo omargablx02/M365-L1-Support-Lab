@@ -2,3 +2,6 @@ raw/
 *.local.*
 *.tmp
 .env
+
+.archify/
+

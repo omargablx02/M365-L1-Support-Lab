@@ -53,10 +53,16 @@ A user reports that a file in SharePoint was deleted by mistake and needs to be 
 - If the file was restored by mistake, delete it again only with confirmation.
 - Keep test/lab files separate from real user data.
 
+
+## Diagram
+
+- [Flow diagram (SVG)](../evidence/22-sharepoint-recycle-bin/22-sharepoint-recycle-bin-diagram.svg)
+
 ## Evidence
 
 | Step | File |
 |------|------|
+| Flow diagram (SVG) | [22-sharepoint-recycle-bin-diagram.svg](../evidence/22-sharepoint-recycle-bin/22-sharepoint-recycle-bin-diagram.svg) |
 | File deleted from folder | [`01-file-deleted.PNG`](../evidence/22-sharepoint-recycle-bin/01-file-deleted.PNG) |
 | File visible in Recycle bin | [`02-file-in-recycle-bin.PNG`](../evidence/22-sharepoint-recycle-bin/02-file-in-recycle-bin.PNG) |
 | File restored to folder | [`03-file-restored.PNG`](../evidence/22-sharepoint-recycle-bin/03-file-restored.PNG) |
@@ -66,3 +72,4 @@ A user reports that a file in SharePoint was deleted by mistake and needs to be 
 - This was a basic site Recycle bin restore test in a Teams-connected SharePoint site.
 - No second-stage recycle bin, retention policy, eDiscovery hold, or admin-level SharePoint restore was tested or claimed.
 - Restore behavior and retention can vary by tenant policy. 
+

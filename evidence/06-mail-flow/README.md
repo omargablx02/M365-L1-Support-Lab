@@ -12,3 +12,7 @@
 **Expanded** is the expected status when a message is sent to a distribution list: Exchange expanded the list to its members. Per-member delivery is shown in [05-distribution-list](../05-distribution-list/README.md).
 
 Tenant domain cropped; no credentials.
+## Diagram
+
+- [06-mail-flow-diagram.svg](06-mail-flow-diagram.svg)
+

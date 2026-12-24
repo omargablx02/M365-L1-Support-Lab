@@ -67,10 +67,16 @@ A user says an email never arrived, a message was delayed, or mail is being forw
 - Re-enable forwarding if it was removed by mistake.
 - Do not release a quarantined message unless you have confirmed it is safe.
 
+
+## Diagram
+
+- [Flow diagram (SVG)](../evidence/06-mail-flow/06-mail-flow-diagram.svg)
+
 ## Evidence
 
 | Step | File |
 |------|------|
+| Flow diagram (SVG) | [06-mail-flow-diagram.svg](../evidence/06-mail-flow/06-mail-flow-diagram.svg) |
 | Message trace result | [`01-message-trace.PNG`](../evidence/06-mail-flow/01-message-trace.PNG) |
 | `labuser2` forwarding is None | [`02-forwarding.PNG`](../evidence/06-mail-flow/02-forwarding.PNG) |
 | Retest message delivered | [`03-retest-delivered.PNG`](../evidence/06-mail-flow/03-retest-delivered.PNG) |
@@ -83,3 +89,6 @@ A user says an email never arrived, a message was delayed, or mail is being forw
 - The trace requires an admin role that can open the Exchange admin center.
 - Do not claim firewall, SMTP gateway, or email security administration.
 - Crop all real addresses and domains before publishing.
+
+
+

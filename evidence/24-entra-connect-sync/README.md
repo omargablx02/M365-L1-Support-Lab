@@ -15,3 +15,7 @@
 | [`04-connector-space.PNG`](04-connector-space.PNG) | Synchronization Service Manager: connector space for `bash.local` (5 distinguished names) | The connector imported only the expected scoped objects |
 
 Lab domain `bash.local` is a fictional lab domain and is visible in these screenshots; it is not redacted.
+## Diagram
+
+- [24-entra-connect-sync-diagram.svg](24-entra-connect-sync-diagram.svg)
+

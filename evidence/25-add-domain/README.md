@@ -9,3 +9,7 @@
 | [`02-domains-page.PNG`](02-domains-page.PNG) | Microsoft 365 admin center > Domains page | Domains page was reviewed; no domain add/verification was performed |
 
 Tenant/domain/personal data cropped or blurred.
+## Diagram
+
+- [25-add-domain-name-diagram.svg](25-add-domain-name-diagram.svg)
+

@@ -34,10 +34,16 @@ No domain was added. No DNS records were created/changed. No tenant organization
 | Domains page | Page opens and shows current tenant domains | Passed - page opened (screenshot captured, sensitive data blurred/cropped) |
 | Add/verify custom domain | Not performed (no owned domain/DNS access in lab) | Not performed (by design) |
 
+
+## Diagram
+
+- [Flow diagram (SVG)](../evidence/25-add-domain/25-add-domain-name-diagram.svg)
+
 ## Evidence
 
 | Step | File |
 |------|------|
+| Flow diagram (SVG) | [25-add-domain-name-diagram.svg](../evidence/25-add-domain/25-add-domain-name-diagram.svg) |
 | Organization information page | [`01-org-information.PNG`](../evidence/25-add-domain/01-org-information.PNG) |
 | Domains page | [`02-domains-page.PNG`](../evidence/25-add-domain/02-domains-page.PNG) |
 
@@ -47,3 +53,4 @@ No domain was added. No DNS records were created/changed. No tenant organization
 - Domain verification/addition requires ownership and DNS access for the domain; this lab did not use a real owned domain.
 - DNS values shown by Microsoft 365 (such as the TXT verification value) are tenant-specific and must be taken from the wizard at the time of setup.
 - No tenant settings were changed.
+

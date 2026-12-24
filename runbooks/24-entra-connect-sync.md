@@ -62,10 +62,16 @@ A hybrid setup question such as: "why does an on-prem AD user not appear in Micr
 - In the tenant, delete the synced test user (or move it out of scope and re-run sync) before removing the connector.
 - No tenant-wide identity configuration is changed by this lab.
 
+
+## Diagram
+
+- [Flow diagram (SVG)](../evidence/24-entra-connect-sync/24-entra-connect-sync-diagram.svg)
+
 ## Evidence
 
 | Step | File |
 |------|------|
+| Flow diagram (SVG) | [24-entra-connect-sync-diagram.svg](../evidence/24-entra-connect-sync/24-entra-connect-sync-diagram.svg) |
 | AD OU `LabSync` + test user | [`01-ad-ou-test-user.PNG`](../evidence/24-entra-connect-sync/01-ad-ou-test-user.PNG) |
 | On-premises forest connected (`bash.local`) | [`02a-ad-ds-connect.PNG`](../evidence/24-entra-connect-sync/02a-ad-ds-connect.PNG) |
 | OU scope: `Sync selected domains and OUs`, only `LabSync` ticked | [`02b-ou-filtering.PNG`](../evidence/24-entra-connect-sync/02b-ou-filtering.PNG) |
@@ -82,3 +88,6 @@ A hybrid setup question such as: "why does an on-prem AD user not appear in Micr
 - The first configuration pass had the whole domain in scope; it was corrected to `OU=LabSync` only, then a delta sync ran.
 - No public domain was added or verified in the tenant; synced users sign in with a `*.onmicrosoft.com` UPN because `bash.local` is not a verified domain.
 - Do not claim Exchange hybrid, mail flow coexistence, or writeback (password/device/group) - none of these are configured here.
+
+
+
