@@ -30,6 +30,8 @@ One folder per runbook. Each folder has a short README that says what every scre
 | 24 Entra Connect sync (lab) | [24-entra-connect-sync](24-entra-connect-sync/README.md) | 7 |
 | 25 Add domain name (read-only) | [25-add-domain](25-add-domain/README.md) | 2 |
 | 26 Billing, health & support (read-only) | [26-billing-health-support](26-billing-health-support/README.md) | 3 |
+| 27 Bulk user creation | [27-bulk-user-creation](27-bulk-user-creation/README.md) | 3 |
+| 28 Identity activity review | [28-identity-activity-review](28-identity-activity-review/README.md) | 5 |
 
 ## Naming
 

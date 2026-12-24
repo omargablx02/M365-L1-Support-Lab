@@ -19,7 +19,7 @@ This repo turns those questions into repeatable runbooks with a clear verificati
 
 ## Scope
 
-- 5 lab users in a trial tenant
+- Lab user accounts in a trial tenant, including 6 created by the CSV import in runbook 27
 - Security group and group-based licensing
 - Shared mailbox with delegated access
 - Distribution list and delivery test
@@ -60,6 +60,8 @@ This repo turns those questions into repeatable runbooks with a clear verificati
 | 24 | [Entra Connect sync (lab)](runbooks/24-entra-connect-sync.md) | Tested 2026-12-13; Entra Connect PHS, OU-scoped to `LabSync`, synced user verified in tenant |
 | 25 | [Add domain name (MS-100 V07, read-only)](runbooks/25-add-domain-name.md) | Reviewed 2026-12-12; org info and domains pages reviewed, no domain added/verified |
 | 26 | [Billing, health & support (MS-100 V08, read-only)](runbooks/26-billing-health-support.md) | Reviewed 2026-12-12; read-only evidence captured 2026-12-13 (Your products, Licenses, Message center) |
+| 27 | [Bulk user creation from CSV](runbooks/27-bulk-user-creation.md) | Tested 2026-12-20 and 2026-12-21; 6 users created across two CSV imports, with success confirmations and a licence check captured |
+| 28 | [Identity activity review (Entra audit and sign-in logs)](runbooks/28-identity-activity-review.md) | Tested 2026-12-21 (read-only); audit log filter, event detail and sign-in review evidenced |
 
 Each runbook has a matching evidence folder — see [evidence/README.md](evidence/README.md).
 
@@ -106,9 +108,11 @@ Each runbook has a matching evidence folder — see [evidence/README.md](evidenc
 | 24 Entra Connect sync (lab) | [24-entra-connect-sync](evidence/24-entra-connect-sync/README.md) | 7 |
 | 25 Add domain name (read-only) | [25-add-domain](evidence/25-add-domain/README.md) | 2 |
 | 26 Billing, health & support (read-only) | [26-billing-health-support](evidence/26-billing-health-support/README.md) | 3 |
+| 27 Bulk user creation | [27-bulk-user-creation](evidence/27-bulk-user-creation/README.md) | 3 |
+| 28 Identity activity review | [28-identity-activity-review](evidence/28-identity-activity-review/README.md) | 5 |
 
 Each folder has a short README that says what every screenshot proves.
 
 ## Status
 
-Public as of 02-Dec-2026. Runbooks 01-08 and the read-only 09 security baseline have tested evidence with screenshots. Runbooks 10-22 are also documented with evidence (lab only); 23-26 cover admin portals, Entra Connect sync, domains and billing/health (24 tested, 23/25/26 read-only).
+Public as of 02-Dec-2026. Runbooks 01-08 and the read-only 09 security baseline have tested evidence with screenshots. Runbooks 10-22 are also documented with evidence (lab only); 23-26 cover admin portals, Entra Connect sync, domains and billing/health (24 tested, 23/25/26 read-only); 27 covers bulk user creation from CSV (tested) and 28 a read-only Entra audit and sign-in log review (tested).

@@ -94,7 +94,7 @@ A rejected file creates no accounts. Fix the file and upload it again; there is 
 | Template used | The CSV is the wizard's own sample, header unchanged | Passed 2026-12-21 - template downloaded from the wizard and kept as supplied (15 columns) |
 | CSV accepted | The wizard imports all rows without a validation error | Passed 2026-12-21 - third attempt accepted, no format or address error |
 | Users created | Success confirmation reports the expected number of accounts | Passed 2026-12-21 - "You added 3 users", three accounts listed with masked passwords |
-| Accounts in Active users | The three accounts are listed with the expected UPNs | To verify - open **Users** > **Active users** and check the three accounts; not captured yet |
+| Accounts in Active users | The three accounts are listed with the expected UPNs | Passed 2026-12-21 - account listed in Active users with the Business Basic licence (03-active-users.PNG) |
 | Licence assignment | Microsoft 365 Business Basic is listed under **Licenses and apps** | Verified 2026-12-21 for one account - Microsoft 365 Business Basic ticked, 8 of 25 licences still available |
 | Password behaviour | First sign-in prompts for a password change | To verify - needs a sign-in as one of the new users; not tested |
 | Mail access | A new user can open Outlook on the web | To verify - not tested |
